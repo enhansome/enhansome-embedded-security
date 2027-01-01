@@ -18,10 +18,10 @@
                 "language": "Rust",
                 "license": "MIT",
                 "last_commit": "2026-08-11T15:27:34Z",
-                "open_issues": 103,
+                "open_issues": 113,
                 "owner": "ReFirmLabs",
                 "repo": "binwalk",
-                "stars": 14760,
+                "stars": 14861,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -36,13 +36,13 @@
                 "description": "UEFI firmware image viewer and editor",
                 "homepage": null,
                 "id": 13405986,
-                "language": "C",
+                "language": "C++",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-12-01T22:03:09Z",
-                "open_issues": 21,
+                "last_commit": "2026-12-31T07:47:15Z",
+                "open_issues": 1,
                 "owner": "LongSoft",
                 "repo": "UEFITool",
-                "stars": 5822,
+                "stars": 5902,
                 "topics": []
               },
               "first_seen": "2026-08-31T17:42:38.903Z"
@@ -59,11 +59,11 @@
                 "id": 85205851,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T18:57:06Z",
-                "open_issues": 34,
+                "last_commit": "2026-12-29T23:03:29Z",
+                "open_issues": 19,
                 "owner": "lief-project",
                 "repo": "LIEF",
-                "stars": 5686,
+                "stars": 5724,
                 "topics": [
                   "android",
                   "art",
@@ -100,11 +100,11 @@
                 "id": 52993349,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T16:09:14Z",
-                "open_issues": 124,
+                "last_commit": "2027-01-01T02:27:47Z",
+                "open_issues": 141,
                 "owner": "mandiant",
                 "repo": "flare-floss",
-                "stars": 4250,
+                "stars": 4287,
                 "topics": [
                   "deobfuscation",
                   "flare",
@@ -128,11 +128,11 @@
                 "id": 374917397,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T10:08:57Z",
-                "open_issues": 49,
+                "last_commit": "2027-01-01T01:33:51Z",
+                "open_issues": 50,
                 "owner": "onekey-sec",
                 "repo": "unblob",
-                "stars": 2673,
+                "stars": 2687,
                 "topics": [
                   "archive",
                   "compression",
@@ -155,11 +155,11 @@
                 "id": 16617686,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-10-28T11:13:46Z",
-                "open_issues": 5,
+                "last_commit": "2026-12-30T01:52:58Z",
+                "open_issues": 6,
                 "owner": "slimm609",
                 "repo": "checksec",
-                "stars": 2416,
+                "stars": 2421,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -176,11 +176,11 @@
                 "id": 522646351,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-04T07:20:11Z",
-                "open_issues": 162,
+                "last_commit": "2026-12-18T16:57:44Z",
+                "open_issues": 165,
                 "owner": "redballoonsecurity",
                 "repo": "ofrak",
-                "stars": 2088,
+                "stars": 2091,
                 "topics": [
                   "ctf",
                   "firmware",
@@ -205,11 +205,11 @@
                 "id": 230286627,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-11T19:50:38Z",
-                "open_issues": 14,
+                "last_commit": "2026-12-14T07:52:07Z",
+                "open_issues": 15,
                 "owner": "marin-m",
                 "repo": "vmlinux-to-elf",
-                "stars": 1857,
+                "stars": 1876,
                 "topics": [
                   "elf",
                   "firmware-analysis",
@@ -237,7 +237,7 @@
                 "open_issues": 33,
                 "owner": "fkie-cad",
                 "repo": "cwe_checker",
-                "stars": 1367,
+                "stars": 1368,
                 "topics": [
                   "binary-analysis",
                   "cwe",
@@ -269,7 +269,7 @@
                 "open_issues": 2,
                 "owner": "vulhunt-re",
                 "repo": "vulhunt",
-                "stars": 899,
+                "stars": 900,
                 "topics": [
                   "binary-analysis",
                   "reverse-engineering",
@@ -291,10 +291,10 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2026-09-13T21:32:54Z",
-                "open_issues": 10,
+                "open_issues": 11,
                 "owner": "onekey-sec",
                 "repo": "ubi_reader",
-                "stars": 649,
+                "stars": 650,
                 "topics": []
               },
               "first_seen": "2026-08-31T17:42:38.903Z"
@@ -315,7 +315,7 @@
                 "open_issues": 37,
                 "owner": "devttys0",
                 "repo": "sasquatch",
-                "stars": 569,
+                "stars": 567,
                 "topics": []
               },
               "first_seen": "2026-08-31T17:42:38.903Z"
@@ -332,11 +332,11 @@
                 "id": 1359742580,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-12-02T00:13:47Z",
+                "last_commit": "2026-12-23T17:29:37Z",
                 "open_issues": 10,
                 "owner": "nmatt0",
                 "repo": "moria",
-                "stars": 482,
+                "stars": 508,
                 "topics": [
                   "firmware",
                   "firmware-analysis",
@@ -355,6 +355,60 @@
                 ]
               },
               "first_seen": "2026-11-03T18:03:55.339Z"
+            },
+            {
+              "node_type": "item",
+              "title": "epk2extract",
+              "description": "Firmware extraction tool for LG, Hisense, Sharp, Philips/TPV, Thomson, and similar smart TVs and embedded devices.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Extraction tool for LG, Hisense, Sharp, Philips/TPV, Thompson and similar TVs/Embedded Devices",
+                "homepage": null,
+                "id": 25795045,
+                "language": "C",
+                "license": "GPL-2.0",
+                "last_commit": "2026-12-17T18:42:21Z",
+                "open_issues": 22,
+                "owner": "openlgtv",
+                "repo": "epk2extract",
+                "stars": 471,
+                "topics": [
+                  "binary",
+                  "epk",
+                  "extract",
+                  "firmware",
+                  "iot",
+                  "jffs2",
+                  "smarttv",
+                  "tool"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
+              "title": "rbasefind",
+              "description": "Brute-force scanner that recovers the load base address of a flat 32-bit firmware image by intersecting string offsets with pointer-like words; a frozen but still-standard first step before disassembling raw dumps.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A firmware base address search tool.",
+                "homepage": null,
+                "id": 112968804,
+                "language": "Rust",
+                "license": "MIT",
+                "last_commit": "2020-09-27T20:58:55Z",
+                "open_issues": 1,
+                "owner": "sgayou",
+                "repo": "rbasefind",
+                "stars": 377,
+                "topics": [
+                  "firmware-analysis",
+                  "reverse-engineering"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             },
             {
               "node_type": "item",
@@ -398,7 +452,7 @@
                 "open_issues": 5,
                 "owner": "cmu-sei",
                 "repo": "cert-uefi-parser",
-                "stars": 40,
+                "stars": 45,
                 "topics": [
                   "uefi",
                   "uefi-firmware",
@@ -406,6 +460,40 @@
                 ]
               },
               "first_seen": "2026-11-05T18:16:39.281Z"
+            },
+            {
+              "node_type": "item",
+              "title": "FirmwareDroid",
+              "description": "Research framework automating extraction and security scanning of pre-installed apps from Android firmware images, with a Docker backend, API and database for large-scale studies.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "FirmwareDroid is an analysis framework for Android firmware and Apps. ",
+                "homepage": "https://firmwaredroid.github.io/",
+                "id": 341134243,
+                "language": "Python",
+                "license": "GPL-3.0",
+                "last_commit": "2026-12-15T15:29:06Z",
+                "open_issues": 20,
+                "owner": "FirmwareDroid",
+                "repo": "FirmwareDroid",
+                "stars": 41,
+                "topics": [
+                  "android",
+                  "android-firmware",
+                  "android-pentesting",
+                  "android-security",
+                  "apk",
+                  "firmware",
+                  "mobile-security",
+                  "pentesting",
+                  "security",
+                  "security-research",
+                  "security-tools",
+                  "static-analysis"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             },
             {
               "node_type": "item",
@@ -453,7 +541,7 @@
                 "open_issues": 1,
                 "owner": "R00T-Kim",
                 "repo": "SCOUT",
-                "stars": 14,
+                "stars": 16,
                 "topics": [
                   "binary-analysis",
                   "cyclonedx",
@@ -480,6 +568,71 @@
             },
             {
               "node_type": "item",
+              "title": "Behemoth",
+              "description": "Ghidra-based UEFI vulnerability research framework that generates EDK2 type archives from source, reconstructs stripped DXE driver semantics, and hunts dangerous patterns across the boot chain; the tool behind the Hardwear.io Netherlands 2026 talk listed below.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Ghidra-based UEFI vulnerability research framework for firmware reverse engineering, automated vulnerability hunting, and exploit development.",
+                "homepage": null,
+                "id": 1251222506,
+                "language": "Java",
+                "license": "GPL-3.0",
+                "last_commit": "2026-12-05T22:08:49Z",
+                "open_issues": 0,
+                "owner": "TheMalwareGuardian",
+                "repo": "Behemoth",
+                "stars": 4,
+                "topics": [
+                  "exploit-development",
+                  "firmware-security",
+                  "ghidra",
+                  "reverse-enginnering",
+                  "uefi",
+                  "vulnerability-hunting"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Rollover",
+              "description": "Static scanner that finds 2036/2038 32-bit time rollover failures in firmware images, root filesystems, and ELF binaries without source code.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Find 2036/2038 time bombs in firmware you cannot rebuild.",
+                "homepage": null,
+                "id": 1489929220,
+                "language": "Rust",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-20T19:06:02Z",
+                "open_issues": 1,
+                "owner": "jainprateek0603",
+                "repo": "Rollover",
+                "stars": 3,
+                "topics": [
+                  "binary-analysis",
+                  "elf",
+                  "embedded-linux",
+                  "embedded-security",
+                  "firmware",
+                  "firmware-analysis",
+                  "iot",
+                  "iot-security",
+                  "openwrt",
+                  "rust",
+                  "security",
+                  "static-analysis",
+                  "y2038",
+                  "year-2038",
+                  "year-2038-problem"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
               "title": "Firmware Archaeology Toolset",
               "description": "Stateful CLI for finding, retrieving, and analyzing firmware artifacts across vendor sites, web archives, code forges, and registries; presented at DEF CON 2026 IoT Village.",
               "children": [],
@@ -490,7 +643,7 @@
                 "id": 1438630631,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-30T20:47:33Z",
+                "last_commit": "2026-12-21T20:45:48Z",
                 "open_issues": 2,
                 "owner": "NozomiNetworks",
                 "repo": "firmware-archaeology-toolset",
@@ -516,20 +669,21 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+                "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
                 "homepage": "https://rea.tools",
                 "id": 1209966933,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-02T08:14:30Z",
-                "open_issues": 1146,
+                "last_commit": "2026-12-30T17:27:47Z",
+                "open_issues": 1122,
                 "owner": "morluto",
                 "repo": "rea",
-                "stars": 486519,
+                "stars": 519211,
                 "topics": [
                   "agent-skills",
                   "ai",
                   "android",
+                  "blood",
                   "claude-code",
                   "cli",
                   "cpp",
@@ -544,7 +698,6 @@
                   "rea",
                   "react",
                   "rust",
-                  "security",
                   "touhou",
                   "typescript"
                 ]
@@ -563,11 +716,11 @@
                 "id": 40328394,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-12-01T23:56:26Z",
-                "open_issues": 813,
+                "last_commit": "2027-01-01T15:50:15Z",
+                "open_issues": 880,
                 "owner": "angr",
                 "repo": "angr",
-                "stars": 9449,
+                "stars": 9583,
                 "topics": [
                   "analysis",
                   "angr",
@@ -588,11 +741,11 @@
                 "id": 14735429,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-12-01T13:47:21Z",
-                "open_issues": 355,
+                "last_commit": "2026-12-29T04:25:05Z",
+                "open_issues": 379,
                 "owner": "capstone-engine",
                 "repo": "capstone",
-                "stars": 9233,
+                "stars": 9317,
                 "topics": [
                   "arm",
                   "arm64",
@@ -631,10 +784,10 @@
                 "language": "C++",
                 "license": "MIT",
                 "last_commit": "2026-05-26T09:04:25Z",
-                "open_issues": 459,
+                "open_issues": 460,
                 "owner": "avast",
                 "repo": "retdec",
-                "stars": 8676,
+                "stars": 8693,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -651,11 +804,11 @@
                 "id": 29811166,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-11T15:52:24Z",
-                "open_issues": 48,
+                "last_commit": "2026-12-29T17:10:38Z",
+                "open_issues": 51,
                 "owner": "JonathanSalwan",
                 "repo": "Triton",
-                "stars": 4387,
+                "stars": 4419,
                 "topics": [
                   "binary-analysis",
                   "binary-translation",
@@ -685,10 +838,10 @@
                 "language": "Python",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-03T14:00:53Z",
-                "open_issues": 187,
+                "open_issues": 189,
                 "owner": "cea-sec",
                 "repo": "miasm",
-                "stars": 4031,
+                "stars": 4043,
                 "topics": [
                   "assembler",
                   "disassembler",
@@ -714,11 +867,11 @@
                 "id": 694009642,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T14:35:57Z",
-                "open_issues": 55,
+                "last_commit": "2026-12-16T17:19:08Z",
+                "open_issues": 56,
                 "owner": "google",
                 "repo": "bindiff",
-                "stars": 3258,
+                "stars": 3280,
                 "topics": [
                   "bindiff",
                   "binexport",
@@ -748,10 +901,10 @@
                 "language": "C++",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-08T03:39:55Z",
-                "open_issues": 243,
+                "open_issues": 246,
                 "owner": "keystone-engine",
                 "repo": "keystone",
-                "stars": 2669,
+                "stars": 2681,
                 "topics": [
                   "arm",
                   "arm64",
@@ -782,11 +935,11 @@
                 "id": 39718308,
                 "language": "C#",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-23T18:44:47Z",
-                "open_issues": 166,
+                "last_commit": "2026-12-19T00:36:31Z",
+                "open_issues": 164,
                 "owner": "uxmal",
                 "repo": "reko",
-                "stars": 2645,
+                "stars": 2649,
                 "topics": [
                   "aarch64",
                   "arm",
@@ -821,7 +974,7 @@
                 "open_issues": 17,
                 "owner": "programa-stic",
                 "repo": "barf-project",
-                "stars": 1455,
+                "stars": 1453,
                 "topics": [
                   "arm",
                   "binary-analysis",
@@ -845,11 +998,11 @@
                 "id": 40425410,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-12-02T00:42:26Z",
-                "open_issues": 246,
+                "last_commit": "2027-01-01T05:49:22Z",
+                "open_issues": 244,
                 "owner": "angr",
                 "repo": "angr-management",
-                "stars": 1212,
+                "stars": 1220,
                 "topics": [
                   "angr",
                   "hacktoberfest",
@@ -870,11 +1023,11 @@
                 "id": 26651759,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-16T00:56:26Z",
-                "open_issues": 125,
+                "last_commit": "2026-12-17T00:08:50Z",
+                "open_issues": 132,
                 "owner": "vivisect",
                 "repo": "vivisect",
-                "stars": 1004,
+                "stars": 1007,
                 "topics": [
                   "disassembler",
                   "emulation",
@@ -895,11 +1048,11 @@
                 "id": 169076171,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-30T10:31:27Z",
-                "open_issues": 25,
+                "last_commit": "2026-12-23T13:10:11Z",
+                "open_issues": 23,
                 "owner": "emsec",
                 "repo": "hal",
-                "stars": 854,
+                "stars": 858,
                 "topics": [
                   "embedded-security",
                   "fpga",
@@ -925,11 +1078,11 @@
                 "id": 523736759,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T05:34:14Z",
-                "open_issues": 40,
+                "last_commit": "2026-12-29T20:33:07Z",
+                "open_issues": 43,
                 "owner": "clearbluejar",
                 "repo": "ghidriff",
-                "stars": 829,
+                "stars": 838,
                 "topics": [
                   "binary-diffing",
                   "bindiff",
@@ -953,11 +1106,11 @@
                 "id": 433743529,
                 "language": "Python",
                 "license": "LGPL-2.1",
-                "last_commit": "2026-12-02T08:11:26Z",
+                "last_commit": "2027-01-01T05:40:21Z",
                 "open_issues": 60,
                 "owner": "fkie-cad",
                 "repo": "dewolf",
-                "stars": 238,
+                "stars": 241,
                 "topics": [
                   "binary-analysis",
                   "binaryninja",
@@ -969,6 +1122,41 @@
                 ]
               },
               "first_seen": "2026-08-31T17:42:38.903Z"
+            },
+            {
+              "node_type": "item",
+              "title": "hereticus",
+              "description": "Binary and firmware diffing toolkit in Rust that finds the functions changed between two builds without IDA or Ghidra, with assembly, IL and high-IL diff views and an optional Ghidra extension.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Binary and firmware diffing and analysis toolkit",
+                "homepage": "https://wc0x2b.github.io/hereticus/",
+                "id": 1424868874,
+                "language": "Rust",
+                "license": "Apache-2.0",
+                "last_commit": "2027-01-01T18:30:11Z",
+                "open_issues": 3,
+                "owner": "wc0x2b",
+                "repo": "hereticus",
+                "stars": 18,
+                "topics": [
+                  "binary-analysis",
+                  "binary-diffing",
+                  "bindiff",
+                  "ctf-tools",
+                  "elf",
+                  "firmware",
+                  "firmware-analysis",
+                  "patching-diffing",
+                  "reverse-engineering-tool",
+                  "reverse-engineering-tools",
+                  "rust",
+                  "security-tools",
+                  "vulnerability-research"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             }
           ],
           "description": null,
@@ -989,11 +1177,11 @@
                 "id": 1983660,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T10:29:56Z",
+                "last_commit": "2026-12-31T14:28:55Z",
                 "open_issues": 3,
                 "owner": "openocd-org",
                 "repo": "openocd",
-                "stars": 2401,
+                "stars": 2432,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -1078,10 +1266,10 @@
                 "language": "Python",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-05T23:58:33Z",
-                "open_issues": 24,
+                "open_issues": 23,
                 "owner": "greatscottgadgets",
                 "repo": "facedancer",
-                "stars": 1044,
+                "stars": 1051,
                 "topics": []
               },
               "first_seen": "2026-08-31T17:42:38.903Z"
@@ -1102,7 +1290,7 @@
                 "open_issues": 26,
                 "owner": "xairy",
                 "repo": "raw-gadget",
-                "stars": 534,
+                "stars": 539,
                 "topics": []
               },
               "first_seen": "2026-09-27T15:18:58.731Z"
@@ -1123,7 +1311,7 @@
                 "open_issues": 14,
                 "owner": "nccgroup",
                 "repo": "umap2",
-                "stars": 285,
+                "stars": 283,
                 "topics": []
               },
               "first_seen": "2026-09-13T14:42:06.805Z"
@@ -1144,7 +1332,7 @@
                 "open_issues": 2,
                 "owner": "HydraDancer",
                 "repo": "hydradancer_fw",
-                "stars": 25,
+                "stars": 24,
                 "topics": []
               },
               "first_seen": "2026-09-13T14:42:06.805Z"
@@ -1168,11 +1356,11 @@
                 "id": 76305806,
                 "language": "C",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T07:33:48Z",
-                "open_issues": 104,
+                "last_commit": "2026-12-23T14:29:45Z",
+                "open_issues": 124,
                 "owner": "mcu-tools",
                 "repo": "mcuboot",
-                "stars": 2221,
+                "stars": 2254,
                 "topics": [
                   "bootloader",
                   "device",
@@ -1197,11 +1385,11 @@
                 "id": 119474953,
                 "language": "Java",
                 "license": "MIT",
-                "last_commit": "2026-11-30T19:23:19Z",
-                "open_issues": 53,
+                "last_commit": "2026-12-31T20:33:15Z",
+                "open_issues": 46,
                 "owner": "GrapheneOS",
                 "repo": "Auditor",
-                "stars": 736,
+                "stars": 752,
                 "topics": [
                   "android",
                   "attestation",
@@ -1233,11 +1421,11 @@
                 "id": 152455265,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T21:34:04Z",
-                "open_issues": 24,
+                "last_commit": "2026-12-31T20:31:05Z",
+                "open_issues": 4,
                 "owner": "wolfSSL",
                 "repo": "wolfBoot",
-                "stars": 542,
+                "stars": 556,
                 "topics": [
                   "32-bit",
                   "bootloader",
@@ -1273,11 +1461,11 @@
                 "id": 835826368,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T17:12:29Z",
-                "open_issues": 45,
+                "last_commit": "2026-12-11T16:33:49Z",
+                "open_issues": 50,
                 "owner": "raspberrypi",
                 "repo": "rpi-sb-provisioner",
-                "stars": 212,
+                "stars": 218,
                 "topics": [
                   "cm4",
                   "cm5",
@@ -1292,6 +1480,35 @@
             },
             {
               "node_type": "item",
+              "title": "Wasefire",
+              "description": "Google's secure firmware framework for microcontrollers, running sandboxed WebAssembly applets over a Rust platform layer; the base under OpenSK. Experimental research project.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Secure firmware framework focusing on developer experience",
+                "homepage": "https://google.github.io/wasefire/",
+                "id": 599598236,
+                "language": "Rust",
+                "license": "Apache-2.0",
+                "last_commit": "2027-01-01T17:24:35Z",
+                "open_issues": 58,
+                "owner": "google",
+                "repo": "wasefire",
+                "stars": 199,
+                "topics": [
+                  "embedded",
+                  "firmware",
+                  "framework",
+                  "iot",
+                  "rust",
+                  "security",
+                  "wasm"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
               "title": "Punchboot",
               "description": "Secure bootloader for NXP i.MX systems that verifies signed images in the boot chain, with A/B updates and automatic rollback.",
               "children": [],
@@ -1302,7 +1519,7 @@
                 "id": 136363239,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T14:45:55Z",
+                "last_commit": "2026-12-09T05:51:33Z",
                 "open_issues": 1,
                 "owner": "jonasblixt",
                 "repo": "punchboot",
@@ -1331,11 +1548,11 @@
                 "id": 1179791399,
                 "language": "BitBake",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-14T19:17:40Z",
+                "last_commit": "2026-12-17T17:53:53Z",
                 "open_issues": 0,
                 "owner": "embetrix",
                 "repo": "meta-raspberrypi-secure",
-                "stars": 74,
+                "stars": 76,
                 "topics": [
                   "cm4",
                   "cm5",
@@ -1353,6 +1570,48 @@
                 ]
               },
               "first_seen": "2026-11-04T18:14:08.368Z"
+            },
+            {
+              "node_type": "item",
+              "title": "meta-imx-secure",
+              "description": "Yocto layer providing a security-hardened baseline for NXP i.MX images, with a signed boot chain, verified and encrypted storage, runtime integrity checks, and OTA updates.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Openembedded add-on security layer for NXP i.MX platforms, covering secure boot, secure storage, integrity, encryption, pqc, runtime hardening and OTA updates🔒",
+                "homepage": null,
+                "id": 1428779084,
+                "language": "BitBake",
+                "license": "NOASSERTION",
+                "last_commit": "2027-01-01T14:41:58Z",
+                "open_issues": 2,
+                "owner": "embetrix",
+                "repo": "meta-imx-secure",
+                "stars": 59,
+                "topics": [
+                  "ahab",
+                  "avb",
+                  "cra",
+                  "cyber-resilience-act",
+                  "dmcrypt",
+                  "dmverity",
+                  "ftpm",
+                  "hsm",
+                  "imx8",
+                  "imx9",
+                  "optee",
+                  "ota-updates",
+                  "pkcs11",
+                  "pqc",
+                  "secure-boot",
+                  "secure-enclave",
+                  "secure-storage",
+                  "security",
+                  "selinux",
+                  "yocto-layer"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             }
           ],
           "description": null,
@@ -1373,11 +1632,11 @@
                 "id": 267054247,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T15:59:26Z",
-                "open_issues": 492,
+                "last_commit": "2027-01-01T16:04:35Z",
+                "open_issues": 555,
                 "owner": "anchore",
                 "repo": "grype",
-                "stars": 13389,
+                "stars": 13575,
                 "topics": [
                   "container-image",
                   "containers",
@@ -1410,11 +1669,11 @@
                 "id": 262126497,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T13:31:24Z",
-                "open_issues": 778,
+                "last_commit": "2027-01-01T13:54:43Z",
+                "open_issues": 887,
                 "owner": "anchore",
                 "repo": "syft",
-                "stars": 10010,
+                "stars": 10162,
                 "topics": [
                   "containers",
                   "cyclonedx",
@@ -1443,11 +1702,11 @@
                 "id": 335952417,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T00:54:22Z",
-                "open_issues": 159,
+                "last_commit": "2026-12-29T18:23:49Z",
+                "open_issues": 173,
                 "owner": "sigstore",
                 "repo": "cosign",
-                "stars": 6496,
+                "stars": 6587,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -1464,11 +1723,11 @@
                 "id": 165313961,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T06:03:11Z",
-                "open_issues": 220,
+                "last_commit": "2027-01-01T18:10:33Z",
+                "open_issues": 234,
                 "owner": "ossf",
                 "repo": "cve-bin-tool",
-                "stars": 1818,
+                "stars": 1851,
                 "topics": [
                   "cve",
                   "cvss",
@@ -1504,7 +1763,7 @@
                 "open_issues": 4,
                 "owner": "nmatt0",
                 "repo": "mithril",
-                "stars": 415,
+                "stars": 432,
                 "topics": [
                   "firmware-analysis",
                   "firmware-tools",
@@ -1522,6 +1781,46 @@
                 ]
               },
               "first_seen": "2026-11-03T18:03:55.339Z"
+            },
+            {
+              "node_type": "item",
+              "title": "pqscan",
+              "description": "Scans compiled firmware and binaries for cryptographic algorithms without source code, reading machine code across MIPS, ARM, AArch64, PowerPC, and RISC-V to catch constants that byte searches miss; flags quantum-vulnerable algorithms and emits a CycloneDX CBOM. Pure Python with no dependencies, runs offline.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Find the cryptography inside firmware without source code: flags what a quantum computer breaks, shows the evidence in machine code, writes a CycloneDX CBOM.",
+                "homepage": null,
+                "id": 1475761317,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-24T23:25:30Z",
+                "open_issues": 0,
+                "owner": "opsilux",
+                "repo": "pqscan",
+                "stars": 14,
+                "topics": [
+                  "binary-analysis",
+                  "cbom",
+                  "cryptography",
+                  "cyber-resilience-act",
+                  "cyclonedx",
+                  "embedded-security",
+                  "firmware",
+                  "firmware-analysis",
+                  "iot-security",
+                  "ml-kem",
+                  "openwrt",
+                  "post-quantum",
+                  "pqc",
+                  "quantum-safe",
+                  "reverse-engineering",
+                  "sbom",
+                  "security-tools",
+                  "static-analysis"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             }
           ],
           "description": null,
@@ -1542,11 +1841,11 @@
                 "id": 189044704,
                 "language": "C",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T03:51:22Z",
-                "open_issues": 24,
+                "last_commit": "2026-12-30T10:30:28Z",
+                "open_issues": 30,
                 "owner": "AFLplusplus",
                 "repo": "AFLplusplus",
-                "stars": 6921,
+                "stars": 6988,
                 "topics": [
                   "afl",
                   "afl-compiler",
@@ -1580,10 +1879,10 @@
                 "language": "C",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-25T16:46:26Z",
-                "open_issues": 32,
+                "open_issues": 33,
                 "owner": "google",
                 "repo": "honggfuzz",
-                "stars": 3417,
+                "stars": 3424,
                 "topics": [
                   "c",
                   "fuzzing",
@@ -1604,11 +1903,11 @@
                 "id": 46895564,
                 "language": "Python",
                 "license": "GPL-2.0",
-                "last_commit": "2026-09-21T14:51:47Z",
-                "open_issues": 101,
+                "last_commit": "2026-12-28T10:21:53Z",
+                "open_issues": 103,
                 "owner": "jtpereyda",
                 "repo": "boofuzz",
-                "stars": 2377,
+                "stars": 2386,
                 "topics": [
                   "fuzzing",
                   "python",
@@ -1616,6 +1915,39 @@
                 ]
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
+            },
+            {
+              "node_type": "item",
+              "title": "kAFL",
+              "description": "Hardware-assisted feedback fuzzer from Intel Labs for x86 firmware, kernels, and drivers running as QEMU/KVM guests, using Intel Processor Trace coverage and Nyx snapshotting.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A fuzzer for full VM kernel/driver targets",
+                "homepage": "https://intellabs.github.io/kAFL/",
+                "id": 265391486,
+                "language": "Makefile",
+                "license": "MIT",
+                "last_commit": "2026-12-15T15:08:39Z",
+                "open_issues": 52,
+                "owner": "IntelLabs",
+                "repo": "kAFL",
+                "stars": 828,
+                "topics": [
+                  "firmware",
+                  "fuzzing",
+                  "grimoire",
+                  "intel",
+                  "kernel",
+                  "kvm",
+                  "qemu",
+                  "redqueen",
+                  "research",
+                  "security",
+                  "validation"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             },
             {
               "node_type": "item",
@@ -1633,10 +1965,36 @@
                 "open_issues": 13,
                 "owner": "nccgroup",
                 "repo": "fuzzowski",
-                "stars": 793,
+                "stars": 795,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
+            },
+            {
+              "node_type": "item",
+              "title": "TSFFS",
+              "description": "Snapshotting, coverage-guided fuzzer from Intel built on the SIMICS full-system simulator, targeting UEFI, BIOS, bootloaders, kernel modules, and device firmware with deterministic replay and crash triage.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A snapshotting, coverage-guided fuzzer for software (UEFI, Kernel, firmware, BIOS) built on SIMICS",
+                "homepage": "https://intel.github.io/tsffs/",
+                "id": 690799710,
+                "language": "Rust",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-29T14:33:42Z",
+                "open_issues": 85,
+                "owner": "intel",
+                "repo": "tsffs",
+                "stars": 338,
+                "topics": [
+                  "fuzzing",
+                  "rust",
+                  "security",
+                  "simics"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             },
             {
               "node_type": "item",
@@ -1650,8 +2008,8 @@
                 "id": 334206449,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T12:18:25Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-23T14:31:38Z",
+                "open_issues": 7,
                 "owner": "microsoft",
                 "repo": "side-channel-fuzzer",
                 "stars": 200,
@@ -1681,7 +2039,7 @@
                 "open_issues": 0,
                 "owner": "boschresearch",
                 "repo": "gdbfuzz",
-                "stars": 197,
+                "stars": 196,
                 "topics": [
                   "embedded",
                   "fuzzing",
@@ -1715,11 +2073,11 @@
                     "id": 8859474,
                     "language": "Java",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-25T22:02:06Z",
-                    "open_issues": 478,
+                    "last_commit": "2027-01-01T17:51:22Z",
+                    "open_issues": 598,
                     "owner": "skylot",
                     "repo": "jadx",
-                    "stars": 52143,
+                    "stars": 52568,
                     "topics": [
                       "android",
                       "decompiler",
@@ -1742,10 +2100,10 @@
                     "language": "Java",
                     "license": "GPL-3.0",
                     "last_commit": "2024-07-08T18:45:59Z",
-                    "open_issues": 248,
+                    "open_issues": 249,
                     "owner": "java-decompiler",
                     "repo": "jd-gui",
-                    "stars": 15238,
+                    "stars": 15242,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:15:22.541Z"
@@ -1769,11 +2127,11 @@
                     "id": 1327739,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-30T22:42:45Z",
-                    "open_issues": 211,
+                    "last_commit": "2026-12-31T20:50:49Z",
+                    "open_issues": 218,
                     "owner": "icsharpcode",
                     "repo": "ILSpy",
-                    "stars": 27238,
+                    "stars": 27456,
                     "topics": [
                       "c-sharp",
                       "decompile",
@@ -1801,11 +2159,11 @@
                     "id": 371358850,
                     "language": "C#",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-21T13:55:07Z",
-                    "open_issues": 149,
+                    "last_commit": "2027-01-01T14:11:45Z",
+                    "open_issues": 142,
                     "owner": "dnSpyEx",
                     "repo": "dnSpy",
-                    "stars": 11589,
+                    "stars": 11755,
                     "topics": [
                       "baml",
                       "csharp",
@@ -1842,7 +2200,7 @@
                     "open_issues": 9,
                     "owner": "de4dot",
                     "repo": "de4dot",
-                    "stars": 7426,
+                    "stars": 7412,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:15:22.541Z"
@@ -1868,11 +2226,11 @@
                 "id": 2293158,
                 "language": "Ruby",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T00:32:03Z",
-                "open_issues": 590,
+                "last_commit": "2026-12-30T18:29:04Z",
+                "open_issues": 738,
                 "owner": "rapid7",
                 "repo": "metasploit-framework",
-                "stars": 39729,
+                "stars": 39962,
                 "topics": [
                   "hacktoberfest"
                 ]
@@ -1895,7 +2253,7 @@
                 "open_issues": 65,
                 "owner": "infinition",
                 "repo": "Bjorn",
-                "stars": 6409,
+                "stars": 6441,
                 "topics": [
                   "automated-pentesting",
                   "bruteforce",
@@ -1930,10 +2288,10 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2026-09-19T20:06:04Z",
-                "open_issues": 15,
+                "open_issues": 19,
                 "owner": "a13xp0p0v",
                 "repo": "kernel-hardening-checker",
-                "stars": 2158,
+                "stars": 2171,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -1945,16 +2303,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Open-source autonomous AI penetration testing. 50 specialist agents across web, API, cloud, Active Directory, Kubernetes, CI/CD and AI/LLM (OWASP LLM Top 10), with an evidence-checked attack-path graph. Runs on a local LLM behind a Privacy Gateway. Integrates with GitHub, GitLab, Jenkins, VS Code, JetBrains, n8n, Grafana & Splunk.",
+                "description": "Open-source autonomous AI penetration testing: 50 specialist agents for web, API, cloud, Active Directory, Kubernetes, CI/CD and AI/LLM, with an evidence-checked attack-path graph. Runs locally with a local or cloud LLM (a Privacy Gateway masks target identifiers). Integrates with GitHub, GitLab, Jenkins, VS Code, JetBrains, n8n, Grafana, Splunk.",
                 "homepage": "https://dark-moon.org/",
                 "id": 894433723,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-22T19:32:13Z",
-                "open_issues": 6,
+                "last_commit": "2026-12-29T13:21:07Z",
+                "open_issues": 12,
                 "owner": "ASCIT31",
                 "repo": "Dark-Moon",
-                "stars": 1336,
+                "stars": 1671,
                 "topics": [
                   "active-directory",
                   "ai-penetration-testing",
@@ -1982,6 +2340,33 @@
             },
             {
               "node_type": "item",
+              "title": "Pulsar",
+              "description": "Runtime security monitoring for Linux IoT and edge devices using eBPF probes and a modular rules engine to flag suspicious process, file, and network activity.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A modular and blazing fast runtime security tool for the IoT, powered by eBPF.",
+                "homepage": "https://pulsar.sh",
+                "id": 504882729,
+                "language": "Rust",
+                "license": "NOASSERTION",
+                "last_commit": "2026-12-17T16:53:37Z",
+                "open_issues": 58,
+                "owner": "exein-io",
+                "repo": "pulsar",
+                "stars": 1073,
+                "topics": [
+                  "ebpf",
+                  "kernel",
+                  "linux",
+                  "rust",
+                  "security"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
               "title": "IoTGoat",
               "description": "OWASP intentionally insecure firmware for Raspberry Pi and x86 platforms, providing hands-on practice for the OWASP IoT Top 10 vulnerabilities.",
               "children": [],
@@ -1992,11 +2377,11 @@
                 "id": 212652384,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2025-10-05T01:37:06Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-13T16:49:34Z",
+                "open_issues": 1,
                 "owner": "OWASP",
                 "repo": "IoTGoat",
-                "stars": 973,
+                "stars": 986,
                 "topics": [
                   "embedded-linux",
                   "firmware",
@@ -2026,7 +2411,7 @@
                 "open_issues": 3,
                 "owner": "cruise-automation",
                 "repo": "fwanalyzer",
-                "stars": 517,
+                "stars": 518,
                 "topics": [
                   "android",
                   "embedded-linux",
@@ -2045,6 +2430,71 @@
             },
             {
               "node_type": "item",
+              "title": "Treasure Map",
+              "description": "Static analysis that maps dangerous call sites across an unpacked firmware image and serves the findings over MCP for AI agents, with function-level patch diffing between versions.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A firmware map for your AI agent, served over MCP. Finds dangerous call sites across a whole firmware image and diffs two versions to locate security fixes.",
+                "homepage": "https://tmap.tools",
+                "id": 1260579769,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-29T08:35:31Z",
+                "open_issues": 0,
+                "owner": "JoeyZzZzZz",
+                "repo": "treasure-map",
+                "stars": 114,
+                "topics": [
+                  "ai-agents",
+                  "ai-security",
+                  "binary-analysis",
+                  "bindiff",
+                  "cybersecurity",
+                  "dsh-plugin",
+                  "firmware-security",
+                  "ghidra",
+                  "iot-security",
+                  "mcp",
+                  "mcp-server",
+                  "patch-diffing",
+                  "reverse-engineering",
+                  "security-tools",
+                  "vulnerability-research"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
+              "title": "IFDA",
+              "description": "Deep analysis platform for IoT firmware with automated reverse engineering and vulnerability discovery, a web UI, and firmware version compare/diffing.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "IoT Firmware Deep Analysis: Automated reverse engineering and vulnerability discovery for IoT firmware binaries.",
+                "homepage": "https://ifda.dev",
+                "id": 1290060935,
+                "language": "HTML",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-24T08:03:20Z",
+                "open_issues": 0,
+                "owner": "cn0xroot",
+                "repo": "IFDA",
+                "stars": 98,
+                "topics": [
+                  "analysis",
+                  "firmware",
+                  "ifda",
+                  "iot",
+                  "iot-security",
+                  "reverse-engineering"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
               "title": "OOBscan",
               "description": "Scanner for out-of-band management devices (BMCs, IP-KVMs, PDUs) that audits IPMI exposure and reproduces the findings of the Black Hat USA 2026 \"Lights Out\" BMC research.",
               "children": [],
@@ -2055,11 +2505,11 @@
                 "id": 1323832025,
                 "language": "Go",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-04T03:51:04Z",
+                "last_commit": "2026-12-06T07:27:07Z",
                 "open_issues": 0,
                 "owner": "runZeroInc",
                 "repo": "oobscan",
-                "stars": 93,
+                "stars": 94,
                 "topics": []
               },
               "first_seen": "2026-11-13T18:05:24.200Z"
@@ -2136,6 +2586,40 @@
                 ]
               },
               "first_seen": "2026-11-03T18:03:55.339Z"
+            },
+            {
+              "node_type": "item",
+              "title": "hwntools",
+              "description": "Python library in the style of pwntools for scripting UART consoles, U-Boot interruption, SPI flash dumps, JTAG and firmware triage, with a built-in simulator for trying it without hardware.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "pwntools for hardware — UART, U-Boot, SPI flash, JTAG and firmware analysis in Python",
+                "homepage": "https://hwntools.reflex-hs.jp/",
+                "id": 1481523643,
+                "language": "Rust",
+                "license": "MIT",
+                "last_commit": "2026-12-26T06:33:31Z",
+                "open_issues": 36,
+                "owner": "hina-kura49",
+                "repo": "hwntools",
+                "stars": 5,
+                "topics": [
+                  "ctf",
+                  "embedded-security",
+                  "firmware",
+                  "hardware-hacking",
+                  "hardware-security",
+                  "iot-security",
+                  "jtag",
+                  "pwntools",
+                  "python",
+                  "security",
+                  "u-boot",
+                  "uart"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             }
           ],
           "description": null,
@@ -2160,7 +2644,7 @@
                 "open_issues": 14,
                 "owner": "ucsb-seclab",
                 "repo": "karonte",
-                "stars": 434,
+                "stars": 433,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -2202,7 +2686,7 @@
                 "open_issues": 8,
                 "owner": "sefcom",
                 "repo": "operation-mango-public",
-                "stars": 105,
+                "stars": 108,
                 "topics": []
               },
               "first_seen": "2026-09-27T15:18:58.731Z"
@@ -2223,7 +2707,7 @@
                 "open_issues": 3,
                 "owner": "kuc001",
                 "repo": "EmTaint",
-                "stars": 48,
+                "stars": 47,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -2247,11 +2731,11 @@
                 "id": 7408108,
                 "language": "C",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T02:43:59Z",
-                "open_issues": 467,
+                "last_commit": "2026-12-31T10:08:30Z",
+                "open_issues": 507,
                 "owner": "RT-Thread",
                 "repo": "rt-thread",
-                "stars": 12382,
+                "stars": 12426,
                 "topics": [
                   "aiot",
                   "arm",
@@ -2286,7 +2770,7 @@
                 "open_issues": 5,
                 "owner": "wolfSSL",
                 "repo": "wolfsentry",
-                "stars": 63,
+                "stars": 64,
                 "topics": [
                   "anti-bot",
                   "attack-prevention",
@@ -2330,14 +2814,54 @@
                 "id": 52399959,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-08-13T11:05:38Z",
-                "open_issues": 130,
+                "last_commit": "2026-12-15T15:41:46Z",
+                "open_issues": 129,
                 "owner": "intel",
                 "repo": "confidential-computing.sgx",
-                "stars": 1463,
+                "stars": 1462,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Bao",
+              "description": "Lightweight static partitioning hypervisor for mixed-criticality embedded systems, statically assigning memory, I/O, and CPUs to guests for strong isolation with a minimal trusted computing base; supports Arm, RISC-V, RH850, and TriCore.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Bao, a Lightweight Static Partitioning Hypervisor",
+                "homepage": null,
+                "id": 233099706,
+                "language": "C",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-30T15:19:42Z",
+                "open_issues": 62,
+                "owner": "bao-project",
+                "repo": "bao-hypervisor",
+                "stars": 620,
+                "topics": [
+                  "arm",
+                  "armv8",
+                  "cortex-a",
+                  "cortex-r",
+                  "embedded",
+                  "hypervisor",
+                  "mixed-criticality",
+                  "mmu",
+                  "mpu",
+                  "partitioning",
+                  "rh850",
+                  "risc-v",
+                  "safety",
+                  "security",
+                  "static",
+                  "tc4",
+                  "tricore",
+                  "virtualization"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             },
             {
               "node_type": "item",
@@ -2351,11 +2875,11 @@
                 "id": 107246929,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-10T09:58:16Z",
+                "last_commit": "2026-12-28T20:10:23Z",
                 "open_issues": 26,
                 "owner": "jovanbulck",
                 "repo": "sgx-step",
-                "stars": 482,
+                "stars": 480,
                 "topics": [
                   "enclave",
                   "sgx",
@@ -2376,7 +2900,7 @@
                 "id": 167625003,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T07:11:02Z",
+                "last_commit": "2026-12-29T00:56:56Z",
                 "open_issues": 8,
                 "owner": "apache",
                 "repo": "teaclave-trustzone-sdk",
@@ -2404,11 +2928,11 @@
                 "id": 695282199,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T03:17:54Z",
-                "open_issues": 12,
+                "last_commit": "2027-01-01T02:50:39Z",
+                "open_issues": 14,
                 "owner": "IBM",
                 "repo": "ACE-RISCV",
-                "stars": 224,
+                "stars": 228,
                 "topics": [
                   "confidential-computing",
                   "coq",
@@ -2459,6 +2983,27 @@
             },
             {
               "node_type": "item",
+              "title": "GoTEE",
+              "description": "TamaGo-based trusted execution environment from the USB armory team running Go, Rust, and C trusted applets in ARM TrustZone Secure World or RISC-V SEE while supervising a Normal World Linux kernel.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Go Trusted Execution Environment (TEE)",
+                "homepage": null,
+                "id": 364510419,
+                "language": "Go",
+                "license": "BSD-3-Clause",
+                "last_commit": "2026-12-20T10:44:02Z",
+                "open_issues": 0,
+                "owner": "usbarmory",
+                "repo": "GoTEE",
+                "stars": 162,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
               "title": "mTower",
               "description": "Trusted execution environment for Cortex-M and RISC-V microcontrollers with GlobalPlatform APIs, designed for size-constrained IoT devices.",
               "children": [],
@@ -2469,8 +3014,8 @@
                 "id": 175147774,
                 "language": "C",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T19:43:30Z",
-                "open_issues": 22,
+                "last_commit": "2026-12-14T16:57:23Z",
+                "open_issues": 13,
                 "owner": "Samsung",
                 "repo": "mTower",
                 "stars": 79,
@@ -2493,6 +3038,54 @@
                 ]
               },
               "first_seen": "2026-11-14T16:44:05.838Z"
+            },
+            {
+              "node_type": "item",
+              "title": "optee-pqc",
+              "description": "Post-quantum cryptography in an OP-TEE Trusted Application using leancrypto, exposing ML-KEM (512/768/1024) and ML-DSA (44/65/87) key generation, encapsulation, signing, and verification with private keys kept in the secure world, plus a Linux client and C API.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Post Quantum Cryptography in OP-TEE ",
+                "homepage": null,
+                "id": 1377145818,
+                "language": "C",
+                "license": "BSD-2-Clause",
+                "last_commit": "2026-12-17T09:34:57Z",
+                "open_issues": 0,
+                "owner": "embetrix",
+                "repo": "optee-pqc",
+                "stars": 62,
+                "topics": [
+                  "op-tee",
+                  "post-quantum-cryptography",
+                  "security",
+                  "trusted-execution-environment",
+                  "trustzone"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Vyond",
+              "description": "Samsung secure OS for RISC-V with a Rust security monitor providing enclave isolation, plus a WorldGuard physical-memory isolation implementation on the Chipyard SoC generator.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Vyond is an open source project and the aim of the project is to develop a trusted execution environment (TEE) using WorldGuard which is HW-based security architecture.",
+                "homepage": null,
+                "id": 883517366,
+                "language": "C",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-30T00:59:33Z",
+                "open_issues": 0,
+                "owner": "Samsung",
+                "repo": "Vyond",
+                "stars": 14,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             }
           ],
           "description": null,
@@ -2513,11 +3106,11 @@
                 "id": 228682115,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T07:22:17Z",
-                "open_issues": 16,
+                "last_commit": "2026-12-27T10:53:41Z",
+                "open_issues": 19,
                 "owner": "google",
                 "repo": "OpenSK",
-                "stars": 3496,
+                "stars": 3522,
                 "topics": [
                   "ctap2",
                   "embedded",
@@ -2548,11 +3141,11 @@
                 "id": 38320020,
                 "language": "C",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-27T13:46:50Z",
-                "open_issues": 162,
+                "last_commit": "2026-12-19T17:01:32Z",
+                "open_issues": 177,
                 "owner": "tpm2-software",
                 "repo": "tpm2-tss",
-                "stars": 920,
+                "stars": 930,
                 "topics": [
                   "esapi",
                   "linux",
@@ -2569,6 +3162,32 @@
             },
             {
               "node_type": "item",
+              "title": "tpm2-tools",
+              "description": "Command-line tools for TPM 2.0 devices built on the tpm2-tss stack, covering provisioning, key management, PCR quoting, and attestation workflows.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The source repository for the Trusted Platform Module (TPM2.0) tools",
+                "homepage": "https://tpm2-software.github.io",
+                "id": 41126332,
+                "language": "C",
+                "license": null,
+                "last_commit": "2026-12-01T15:36:47Z",
+                "open_issues": 360,
+                "owner": "tpm2-software",
+                "repo": "tpm2-tools",
+                "stars": 892,
+                "topics": [
+                  "security",
+                  "signing",
+                  "tpm",
+                  "tpm2"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
               "title": "swtpm",
               "description": "Libtpms-based software TPM emulator giving each QEMU/libvirt guest its own virtual TPM (1.2 or 2.0), with socket, character device, and CUSE front-ends plus EK and platform certificate tooling.",
               "children": [],
@@ -2579,11 +3198,11 @@
                 "id": 22190497,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T21:39:04Z",
-                "open_issues": 20,
+                "last_commit": "2026-12-22T19:56:37Z",
+                "open_issues": 23,
                 "owner": "stefanberger",
                 "repo": "swtpm",
-                "stars": 844,
+                "stars": 857,
                 "topics": [
                   "crypto",
                   "qemu",
@@ -2598,6 +3217,58 @@
             },
             {
               "node_type": "item",
+              "title": "Pico HSM",
+              "description": "Open-source firmware turning a Raspberry Pi Pico or ESP32-S3 into a PKCS#11 hardware security module with on-device key generation, encrypted key storage, and PIN authorization.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Hardware Security Module (HSM) for Raspberry Pico and ESP32",
+                "homepage": "https://www.picokeys.com",
+                "id": 442914333,
+                "language": "C",
+                "license": "AGPL-3.0",
+                "last_commit": "2026-11-25T11:02:03Z",
+                "open_issues": 15,
+                "owner": "polhenarejos",
+                "repo": "pico-hsm",
+                "stars": 615,
+                "topics": [
+                  "cryptography",
+                  "firmware",
+                  "hsm",
+                  "raspberry-pi-pico"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Trussed",
+              "description": "Rust framework for building modern cryptographic firmware, an initiative of SoloKeys in collaboration with Nitrokey; actively developed, with APIs still unstable.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Modern Cryptographic Firmware",
+                "homepage": "https://trussed.dev",
+                "id": 334655445,
+                "language": "Rust",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-17T15:36:03Z",
+                "open_issues": 21,
+                "owner": "trussed-dev",
+                "repo": "trussed",
+                "stars": 526,
+                "topics": [
+                  "cryptography",
+                  "embedded",
+                  "security",
+                  "trussed"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
               "title": "Caliptra",
               "description": "Apache-2.0 silicon root of trust block for datacenter CPUs, GPUs, and DPUs providing DICE identity, measured boot, and attestation; maintained under CHIPS Alliance, with ML-DSA post-quantum signing added in 2.x.",
               "children": [],
@@ -2608,14 +3279,69 @@
                 "id": 598728727,
                 "language": null,
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T19:35:34Z",
-                "open_issues": 167,
+                "last_commit": "2026-12-18T18:17:45Z",
+                "open_issues": 186,
                 "owner": "chipsalliance",
                 "repo": "Caliptra",
-                "stars": 499,
+                "stars": 516,
                 "topics": []
               },
               "first_seen": "2026-09-13T14:42:06.805Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Tillitis TKey",
+              "description": "Open-source, open-hardware FPGA USB security token whose DICE-like measured boot binds cryptographic assets to the exact application loaded, letting it serve as a general-purpose root of trust.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "FPGA verilog and firmware for TKey, the flexible and open USB security key 🔑",
+                "homepage": "https://www.tillitis.se",
+                "id": 538359993,
+                "language": "C",
+                "license": null,
+                "last_commit": "2026-12-22T13:13:45Z",
+                "open_issues": 33,
+                "owner": "tillitis",
+                "repo": "tillitis-key1",
+                "stars": 455,
+                "topics": [
+                  "fpga",
+                  "open-hardware",
+                  "open-source",
+                  "security-token"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
+              "title": "tpm2-pkcs11",
+              "description": "PKCS#11 interface that exposes a TPM 2.0 device as a cryptographic token, usable by SSH, EAP-TLS, and other PKCS#11 consumers.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A PKCS#11 interface for TPM2 hardware",
+                "homepage": "https://tpm2-software.github.io",
+                "id": 149639749,
+                "language": "C",
+                "license": "NOASSERTION",
+                "last_commit": "2026-12-27T17:40:49Z",
+                "open_issues": 124,
+                "owner": "tpm2-software",
+                "repo": "tpm2-pkcs11",
+                "stars": 374,
+                "topics": [
+                  "crypto",
+                  "cryptography",
+                  "pkcs11",
+                  "security",
+                  "signing",
+                  "tpm",
+                  "tpm2"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             },
             {
               "node_type": "item",
@@ -2629,11 +3355,11 @@
                 "id": 119579647,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T23:48:02Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-31T21:40:31Z",
+                "open_issues": 7,
                 "owner": "wolfSSL",
                 "repo": "wolfTPM",
-                "stars": 351,
+                "stars": 362,
                 "topics": [
                   "cryptography",
                   "ecc",
@@ -2691,6 +3417,31 @@
             },
             {
               "node_type": "item",
+              "title": "TROPIC01",
+              "description": "Auditable secure element from Tropic Square built on a RISC-V core and SPECT cryptographic coprocessor, with hardware RTL, application firmware, and security architecture open for review.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "TROPIC01 Secure Element Main repository",
+                "homepage": "https://tropicsquare.com/tropic01",
+                "id": 307775203,
+                "language": null,
+                "license": null,
+                "last_commit": "2026-11-26T09:49:23Z",
+                "open_issues": 2,
+                "owner": "tropicsquare",
+                "repo": "tropic01",
+                "stars": 122,
+                "topics": [
+                  "chip",
+                  "open-source",
+                  "security"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
               "title": "tpm2-algtest",
               "description": "Tests real TPM 2.0 chips for RNG output quality, key generation timing, algorithm support, and implementation fingerprints across 80+ firmware revisions from 6 vendors. From CRoCS (discoverers of ROCA). CHES 2024.",
               "children": [],
@@ -2705,7 +3456,7 @@
                 "open_issues": 2,
                 "owner": "crocs-muni",
                 "repo": "tpm2-algtest",
-                "stars": 7,
+                "stars": 8,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -2729,11 +3480,11 @@
                 "id": 31374735,
                 "language": "C",
                 "license": "LGPL-2.1",
-                "last_commit": "2026-12-02T08:02:29Z",
-                "open_issues": 135,
+                "last_commit": "2027-01-01T16:31:28Z",
+                "open_issues": 146,
                 "owner": "fwupd",
                 "repo": "fwupd",
-                "stars": 4249,
+                "stars": 4281,
                 "topics": [
                   "c",
                   "firmware",
@@ -2757,16 +3508,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "The wolfSSL library is a small, fast, portable implementation of TLS/SSL for embedded devices to the cloud.  wolfSSL supports up to TLS 1.3 and DTLS 1.3! Update to wolfSSL 5.9.1 for the latest CVE fixes.",
+                "description": "The wolfSSL library is a small, fast, portable implementation of TLS/SSL for embedded devices to the cloud.  wolfSSL supports up to TLS 1.3 and DTLS 1.3! Update to wolfSSL 5.9.6 for the latest CVE fixes.",
                 "homepage": "https://www.wolfssl.com",
                 "id": 28928522,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T03:01:51Z",
-                "open_issues": 205,
+                "last_commit": "2027-01-01T16:12:58Z",
+                "open_issues": 306,
                 "owner": "wolfSSL",
                 "repo": "wolfssl",
-                "stars": 3002,
+                "stars": 3040,
                 "topics": [
                   "c-library",
                   "cipher-suites",
@@ -2808,7 +3559,7 @@
                 "open_issues": 34,
                 "owner": "riverloopsec",
                 "repo": "killerbee",
-                "stars": 853,
+                "stars": 851,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -2825,11 +3576,11 @@
                 "id": 21134745,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-12-01T22:10:51Z",
-                "open_issues": 9,
+                "last_commit": "2026-12-31T20:05:46Z",
+                "open_issues": 5,
                 "owner": "wolfSSL",
                 "repo": "wolfssh",
-                "stars": 511,
+                "stars": 521,
                 "topics": [
                   "c",
                   "cryptography",
@@ -2878,6 +3629,48 @@
             },
             {
               "node_type": "item",
+              "title": "TinyPKI",
+              "description": "Lightweight C11 PKI core for constrained IoT and edge networks, with ECQV implicit certificates, sparse Merkle revocation proofs, and Merkle Mountain Range issuance transparency.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "TinyPKI is a lightweight C11/OpenSSL PKI core for constrained IoT and edge networks, combining ECQV implicit certificates, sparse Merkle revocation proofs, MMR issuance transparency, CA-signed checkpoints, t-of-n edge witnesses, and SM2/SM3/SM4 sessions.",
+                "homepage": null,
+                "id": 1117297310,
+                "language": "Makefile",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-23T09:07:30Z",
+                "open_issues": 0,
+                "owner": "kakahuote1",
+                "repo": "TinyPKI",
+                "stars": 240,
+                "topics": [
+                  "c11",
+                  "certificate-revocation",
+                  "certificate-transparency",
+                  "cryptography",
+                  "ecqv",
+                  "edge-computing",
+                  "embedded-security",
+                  "iot-security",
+                  "lightweight-pki",
+                  "merkle-mountain-range",
+                  "merkle-tree",
+                  "offline-verification",
+                  "openssl",
+                  "pki",
+                  "secure-session",
+                  "sm2",
+                  "sm3",
+                  "sm4",
+                  "sparse-merkle-tree",
+                  "threshold-policy"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
               "title": "U-Fuzz",
               "description": "Universal stateful fuzzer that infers a protocol's state machine from a handful of benign packet captures, then generates crashing test cases; demonstrated against CoAP, Zigbee, and 5G NR.",
               "children": [],
@@ -2909,11 +3702,11 @@
                 "id": 1422481997,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-02T07:33:06Z",
+                "last_commit": "2027-01-01T09:03:32Z",
                 "open_issues": 0,
                 "owner": "emirmrkaljevic",
                 "repo": "iotaudit",
-                "stars": 15,
+                "stars": 20,
                 "topics": [
                   "cli",
                   "cybersecurity",
@@ -2935,6 +3728,54 @@
                 ]
               },
               "first_seen": "2026-11-11T18:03:48.892Z"
+            },
+            {
+              "node_type": "item",
+              "title": "PQMesh",
+              "description": "Experimental mutually authenticated post-quantum DTLS 1.3 endpoints and reproducible sleepy-link experiments for Thread, in JavaScript and Python.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Experimental mutually authenticated post-quantum DTLS 1.3 endpoints and reproducible sleepy-link experiments for Thread",
+                "homepage": null,
+                "id": 1500151658,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-12-18T17:28:23Z",
+                "open_issues": 0,
+                "owner": "nazeeh111",
+                "repo": "PQMesh",
+                "stars": 0,
+                "topics": [
+                  "dtls",
+                  "ml-dsa",
+                  "ml-kem",
+                  "openthread",
+                  "post-quantum-cryptography"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
+              "title": "wolfFDO",
+              "description": "Device-side FIDO Device Onboard (FDO) 2.0 and 1.1 agent in C for microcontrollers, with no dynamic allocation, software or TPM 2.0 key backends, and firmware download into a wolfBoot update partition.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Embedded FIDO Device Onboard (FDO) 2.0 device agent in C. DI, TO1 and TO2 over HTTP/CBOR with wolfCOSE, no dynamic allocation, pluggable credential and key backends (software, TPM 2.0), fdo.download straight into a wolfBoot update partition. Post-quantum key exchange and attestation as an extension.",
+                "homepage": null,
+                "id": 1481201240,
+                "language": "C",
+                "license": "GPL-3.0",
+                "last_commit": "2026-12-29T18:42:06Z",
+                "open_issues": 0,
+                "owner": "wolfSSL",
+                "repo": "wolfFDO",
+                "stars": 0,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             }
           ],
           "description": null,
@@ -2959,7 +3800,7 @@
                 "open_issues": 18,
                 "owner": "securing",
                 "repo": "gattacker",
-                "stars": 857,
+                "stars": 859,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -2980,7 +3821,7 @@
                 "open_issues": 41,
                 "owner": "DigitalSecurity",
                 "repo": "btlejuice",
-                "stars": 853,
+                "stars": 852,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -3001,7 +3842,7 @@
                 "open_issues": 21,
                 "owner": "seemoo-lab",
                 "repo": "internalblue",
-                "stars": 795,
+                "stars": 797,
                 "topics": [
                   "android",
                   "ble",
@@ -3031,10 +3872,10 @@
                 "language": "Jupyter Notebook",
                 "license": "NOASSERTION",
                 "last_commit": "2026-08-23T16:32:38Z",
-                "open_issues": 3,
+                "open_issues": 5,
                 "owner": "sgxgsx",
                 "repo": "BlueToolkit",
-                "stars": 753,
+                "stars": 770,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -3070,10 +3911,44 @@
                 "open_issues": 32,
                 "owner": "Matheus-Garbelini",
                 "repo": "braktooth_esp32_bluetooth_classic_attacks",
-                "stars": 598,
+                "stars": 602,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
+            },
+            {
+              "node_type": "item",
+              "title": "BLEeding",
+              "description": "Bluetooth/BLE jamming, signal inhibition, DoS and DeAuth attack.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Bluetooth/BLE jamming, signal inhibition, DoS and DeAuth attack.",
+                "homepage": null,
+                "id": 764287590,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2025-10-16T07:30:49Z",
+                "open_issues": 4,
+                "owner": "sammwyy",
+                "repo": "BLEeding",
+                "stars": 469,
+                "topics": [
+                  "bluetooth",
+                  "bluetooth-connection",
+                  "bluetooth-low-energy",
+                  "ddos",
+                  "dos",
+                  "hacking",
+                  "hardware-hacking",
+                  "inhibition",
+                  "jammer",
+                  "jamming",
+                  "raspberry-pi",
+                  "wireless"
+                ]
+              },
+              "first_seen": "2026-11-02T20:30:23.257Z"
             },
             {
               "node_type": "item",
@@ -3091,7 +3966,7 @@
                 "open_issues": 32,
                 "owner": "mikeryan",
                 "repo": "ice9-bluetooth-sniffer",
-                "stars": 455,
+                "stars": 456,
                 "topics": [
                   "bladerf",
                   "ble-sniffer",
@@ -3113,40 +3988,6 @@
             },
             {
               "node_type": "item",
-              "title": "BLEeding",
-              "description": "Bluetooth/BLE jamming, signal inhibition, DoS and DeAuth attack.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Bluetooth/BLE jamming, signal inhibition, DoS and DeAuth attack.",
-                "homepage": null,
-                "id": 764287590,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2025-10-16T07:30:49Z",
-                "open_issues": 4,
-                "owner": "sammwyy",
-                "repo": "BLEeding",
-                "stars": 452,
-                "topics": [
-                  "bluetooth",
-                  "bluetooth-connection",
-                  "bluetooth-low-energy",
-                  "ddos",
-                  "dos",
-                  "hacking",
-                  "hardware-hacking",
-                  "inhibition",
-                  "jammer",
-                  "jamming",
-                  "raspberry-pi",
-                  "wireless"
-                ]
-              },
-              "first_seen": "2026-11-02T20:30:23.257Z"
-            },
-            {
-              "node_type": "item",
               "title": "BLE-Security-Attack-Defence",
               "description": "Curated collection of Bluetooth Low Energy attack and defence research, covering tools, papers, and documented vulnerabilities in BLE stacks.",
               "children": [],
@@ -3161,7 +4002,7 @@
                 "open_issues": 2,
                 "owner": "Charmve",
                 "repo": "BLE-Security-Attack-Defence",
-                "stars": 360,
+                "stars": 358,
                 "topics": [
                   "ble",
                   "ble-security",
@@ -3194,11 +4035,11 @@
                 "id": 501437894,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-23T10:04:05Z",
+                "last_commit": "2026-12-25T10:38:29Z",
                 "open_issues": 75,
                 "owner": "whad-team",
                 "repo": "whad-client",
-                "stars": 354,
+                "stars": 355,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -3236,11 +4077,11 @@
                 "id": 1196320461,
                 "language": "TypeScript",
                 "license": "CC-BY-4.0",
-                "last_commit": "2026-09-21T23:20:55Z",
+                "last_commit": "2026-12-29T14:19:49Z",
                 "open_issues": 3,
                 "owner": "KULeuven-COSIC",
                 "repo": "WhisperPair",
-                "stars": 122,
+                "stars": 130,
                 "topics": [
                   "bluetooth",
                   "bluetooth-security",
@@ -3267,7 +4108,7 @@
                 "open_issues": 0,
                 "owner": "OSUSecLab",
                 "repo": "FirmXRay",
-                "stars": 78,
+                "stars": 77,
                 "topics": []
               },
               "first_seen": "2026-09-27T15:18:58.731Z"
@@ -3295,7 +4136,7 @@
                 "open_issues": 4,
                 "owner": "akestoridis",
                 "repo": "zigator",
-                "stars": 35,
+                "stars": 34,
                 "topics": []
               },
               "first_seen": "2026-08-31T17:42:38.903Z"
@@ -3337,7 +4178,7 @@
                 "open_issues": 1,
                 "owner": "zigbeeprotocol",
                 "repo": "Z-Fuzzer",
-                "stars": 10,
+                "stars": 9,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -3361,11 +4202,11 @@
                 "id": 716335769,
                 "language": "Rust",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T22:35:56Z",
-                "open_issues": 106,
+                "last_commit": "2026-12-30T18:46:34Z",
+                "open_issues": 107,
                 "owner": "EFForg",
                 "repo": "rayhunter",
-                "stars": 6102,
+                "stars": 6194,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -3382,11 +4223,11 @@
                 "id": 80611216,
                 "language": "C",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-02T07:53:33Z",
-                "open_issues": 395,
+                "last_commit": "2027-01-01T12:14:27Z",
+                "open_issues": 414,
                 "owner": "open5gs",
                 "repo": "open5gs",
-                "stars": 2828,
+                "stars": 2865,
                 "topics": [
                   "3gpp",
                   "4g",
@@ -3414,11 +4255,11 @@
                 "id": 195964900,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-10-20T03:22:19Z",
+                "last_commit": "2026-12-21T13:52:43Z",
                 "open_issues": 120,
                 "owner": "P1sec",
                 "repo": "QCSuper",
-                "stars": 1686,
+                "stars": 1710,
                 "topics": [
                   "baseband",
                   "gsm",
@@ -3447,7 +4288,7 @@
                 "open_issues": 20,
                 "owner": "FirmWire",
                 "repo": "FirmWire",
-                "stars": 898,
+                "stars": 900,
                 "topics": [
                   "baseband",
                   "emulation",
@@ -3473,10 +4314,10 @@
                 "language": "Swift",
                 "license": "GPL-3.0",
                 "last_commit": "2026-10-25T10:06:57Z",
-                "open_issues": 2,
+                "open_issues": 4,
                 "owner": "seemoo-lab",
                 "repo": "CellGuard",
-                "stars": 447,
+                "stars": 453,
                 "topics": [
                   "baseband",
                   "ios"
@@ -3496,11 +4337,11 @@
                 "id": 6985130,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-10-19T11:23:11Z",
+                "last_commit": "2026-12-22T13:31:30Z",
                 "open_issues": 1,
                 "owner": "osmocom",
                 "repo": "osmocom-bb",
-                "stars": 333,
+                "stars": 337,
                 "topics": [
                   "3gpp",
                   "cellular",
@@ -3510,6 +4351,32 @@
                 ]
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
+            },
+            {
+              "node_type": "item",
+              "title": "BaseTrace",
+              "description": "Framework of Wireshark dissectors, a QMI packet injector, and a Binary Ninja loader for researching the interface between an iPhone's application processor and its Qualcomm, Intel, or Apple baseband.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A framework for researching the interface between the iPhone's application processor and its baseband",
+                "homepage": null,
+                "id": 864498620,
+                "language": "Python",
+                "license": "GPL-3.0",
+                "last_commit": "2026-05-19T13:27:45Z",
+                "open_issues": 0,
+                "owner": "seemoo-lab",
+                "repo": "BaseTrace",
+                "stars": 95,
+                "topics": [
+                  "baseband",
+                  "intel",
+                  "ios",
+                  "qualcomm"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             },
             {
               "node_type": "item",
@@ -3523,11 +4390,11 @@
                 "id": 1248828440,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T08:44:31Z",
+                "last_commit": "2026-12-23T05:37:20Z",
                 "open_issues": 27,
                 "owner": "P1sec",
                 "repo": "DiagNG",
-                "stars": 30,
+                "stars": 36,
                 "topics": [
                   "baseband",
                   "linux-app",
@@ -3557,11 +4424,11 @@
                 "id": 290152313,
                 "language": "Shell",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T15:14:59Z",
-                "open_issues": 16,
+                "last_commit": "2026-12-28T03:40:53Z",
+                "open_issues": 53,
                 "owner": "e-m-b-a",
                 "repo": "emba",
-                "stars": 3792,
+                "stars": 3828,
                 "topics": [
                   "artificial-intelligence",
                   "binary-analysis",
@@ -3599,11 +4466,11 @@
                 "id": 71746038,
                 "language": "Rust",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T06:18:00Z",
-                "open_issues": 26,
+                "last_commit": "2026-12-21T23:47:41Z",
+                "open_issues": 24,
                 "owner": "attify",
                 "repo": "firmware-analysis-toolkit",
-                "stars": 1642,
+                "stars": 1651,
                 "topics": [
                   "binary-analysis",
                   "firmware",
@@ -3636,7 +4503,7 @@
                 "open_issues": 6,
                 "owner": "scriptingxss",
                 "repo": "owasp-fstm",
-                "stars": 515,
+                "stars": 522,
                 "topics": [
                   "embedded-security",
                   "firmware",
@@ -3668,7 +4535,7 @@
                 "open_issues": 13,
                 "owner": "e-m-b-a",
                 "repo": "embark",
-                "stars": 399,
+                "stars": 400,
                 "topics": [
                   "data-analysis",
                   "django",
@@ -3704,7 +4571,7 @@
                 "open_issues": 0,
                 "owner": "binarly-io",
                 "repo": "fwhunt-scan",
-                "stars": 250,
+                "stars": 252,
                 "topics": [
                   "efi-guid",
                   "efi-protocols",
@@ -3737,10 +4604,10 @@
                 "language": "C",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-10T13:58:02Z",
-                "open_issues": 284,
+                "open_issues": 318,
                 "owner": "unicorn-engine",
                 "repo": "unicorn",
-                "stars": 9631,
+                "stars": 9730,
                 "topics": [
                   "arm",
                   "arm64",
@@ -3777,10 +4644,10 @@
                 "language": "Python",
                 "license": "GPL-2.0",
                 "last_commit": "2026-10-23T23:47:10Z",
-                "open_issues": 146,
+                "open_issues": 152,
                 "owner": "qilingframework",
                 "repo": "qiling",
-                "stars": 6206,
+                "stars": 6232,
                 "topics": [
                   "analysis",
                   "binary",
@@ -3813,7 +4680,7 @@
                 "open_issues": 97,
                 "owner": "panda-re",
                 "repo": "panda",
-                "stars": 2802,
+                "stars": 2807,
                 "topics": [
                   "dynamic-analysis",
                   "pandare",
@@ -3840,7 +4707,7 @@
                 "open_issues": 107,
                 "owner": "firmadyne",
                 "repo": "firmadyne",
-                "stars": 2131,
+                "stars": 2140,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -3861,7 +4728,7 @@
                 "open_issues": 48,
                 "owner": "pr0v3rbs",
                 "repo": "FirmAE",
-                "stars": 978,
+                "stars": 992,
                 "topics": [
                   "analysis",
                   "arbitration",
@@ -3888,7 +4755,7 @@
                 "open_issues": 27,
                 "owner": "avatartwo",
                 "repo": "avatar2",
-                "stars": 586,
+                "stars": 588,
                 "topics": [
                   "binary-analysis",
                   "embedded-systems",
@@ -3896,6 +4763,33 @@
                 ]
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Styx Emulator",
+              "description": "Composable Rust emulation framework for building custom emulators for non-standard targets such as DSPs, coprocessors, and unusual SoCs, with LibAFL bug-finding plugins, a GDB server, and instrumentation for security research.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Multi-architecture emulation for the modern era.",
+                "homepage": "https://docs.styx-emulator.org/",
+                "id": 1017026150,
+                "language": "Rust",
+                "license": "BSD-2-Clause",
+                "last_commit": "2026-12-10T19:19:30Z",
+                "open_issues": 85,
+                "owner": "styx-emulator",
+                "repo": "styx-emulator",
+                "stars": 308,
+                "topics": [
+                  "coprocessor",
+                  "dsp",
+                  "emulation",
+                  "emulator",
+                  "firmware"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             },
             {
               "node_type": "item",
@@ -3913,7 +4807,7 @@
                 "open_issues": 3,
                 "owner": "embedded-sec",
                 "repo": "halucinator",
-                "stars": 167,
+                "stars": 168,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -3955,7 +4849,7 @@
                 "open_issues": 2,
                 "owner": "BUseclab",
                 "repo": "FirmSolo",
-                "stars": 22,
+                "stars": 23,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -3980,6 +4874,48 @@
                 "topics": []
               },
               "first_seen": "2026-11-11T18:03:48.892Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Khost",
+              "description": "KVM-based rehosting that runs MCU firmware near-natively on Arm hardware, with AFL++ and LibAFL fuzzing backends. USENIX Security 2026.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The repository of Khost",
+                "homepage": null,
+                "id": 1131741214,
+                "language": "Rust",
+                "license": "Apache-2.0",
+                "last_commit": "2026-06-05T11:18:48Z",
+                "open_issues": 1,
+                "owner": "seclab-fudan",
+                "repo": "Khost",
+                "stars": 5,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
+              "title": "BoardRunner",
+              "description": "Compositional MCU firmware rehosting framework pairing reusable Virtual I/O peripheral models, adapted via hardware-in-the-loop observation and automaton learning, with the FastDyn JIT execution engine; 12.74x average speedup over HALucinator across five boards and 70 SDK workloads. ACM CCS 2026.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Generate your peripheral models using our tool!",
+                "homepage": null,
+                "id": 1136922771,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-04T16:26:36Z",
+                "open_issues": 0,
+                "owner": "boardrunner2049",
+                "repo": "BoardRunner",
+                "stars": 1,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             }
           ],
           "description": null,
@@ -4026,11 +4962,11 @@
                 "id": 564154444,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T23:40:46Z",
-                "open_issues": 16,
+                "last_commit": "2026-12-15T00:16:34Z",
+                "open_issues": 18,
                 "owner": "icicle-emu",
                 "repo": "icicle-emu",
-                "stars": 319,
+                "stars": 326,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -4118,6 +5054,27 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
+            },
+            {
+              "node_type": "item",
+              "title": "MultiFuzz",
+              "description": "Multi-stream fuzzer for monolithic MCU firmware that fuzzes each input stream (MMIO, DMA, interrupts) with its own queue and coverage feedback, built on a Ghidra-based emulator. USENIX Security 2024.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "MultiFuzz: A Multi-stream Fuzzer For Testing Monolithic Firmware",
+                "homepage": null,
+                "id": 798092919,
+                "language": "Rust",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-24T00:29:39Z",
+                "open_issues": 0,
+                "owner": "MultiFuzz",
+                "repo": "MultiFuzz",
+                "stars": 43,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             }
           ],
           "description": null,
@@ -4144,11 +5101,11 @@
                 "id": 1014515436,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-12-01T21:06:34Z",
+                "last_commit": "2026-12-28T19:54:27Z",
                 "open_issues": 31,
                 "owner": "geo-tp",
                 "repo": "ESP32-Bit-Pirate",
-                "stars": 6466,
+                "stars": 6692,
                 "topics": [
                   "arduino",
                   "bluetooth",
@@ -4190,7 +5147,7 @@
                 "open_issues": 13,
                 "owner": "MatthewKuKanich",
                 "repo": "CAN_Commander",
-                "stars": 1098,
+                "stars": 1114,
                 "topics": [
                   "automotive",
                   "can-bus",
@@ -4222,7 +5179,7 @@
                 "open_issues": 2,
                 "owner": "tigard-tools",
                 "repo": "tigard",
-                "stars": 912,
+                "stars": 931,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -4250,7 +5207,7 @@
                 "open_issues": 4,
                 "owner": "grandideastudio",
                 "repo": "jtagulator",
-                "stars": 827,
+                "stars": 832,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -4271,7 +5228,7 @@
                 "open_issues": 14,
                 "owner": "cyphunk",
                 "repo": "JTAGenum",
-                "stars": 805,
+                "stars": 807,
                 "topics": [
                   "arduino",
                   "jtag",
@@ -4296,7 +5253,7 @@
                 "open_issues": 10,
                 "owner": "dirtyjtag",
                 "repo": "DirtyJTAG",
-                "stars": 650,
+                "stars": 653,
                 "topics": [
                   "arm",
                   "c",
@@ -4323,11 +5280,11 @@
                 "id": 410987287,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2025-07-12T01:28:50Z",
-                "open_issues": 6,
+                "last_commit": "2026-12-31T18:36:41Z",
+                "open_issues": 7,
                 "owner": "Aodrulez",
                 "repo": "blueTag",
-                "stars": 493,
+                "stars": 500,
                 "topics": []
               },
               "first_seen": "2026-09-27T15:18:58.731Z"
@@ -4367,31 +5324,6 @@
           "children": [
             {
               "node_type": "item",
-              "title": "LUNA",
-              "description": "FPGA-based USB analysis and development platform from Great Scott Gadgets, enabling USB sniffing, protocol fuzzing, and custom USB peripheral development via Amaranth HDL.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Amaranth HDL framework for monitoring, hacking, and developing USB devices",
-                "homepage": "https://greatscottgadgets.com/cynthion/",
-                "id": 215722076,
-                "language": "Python",
-                "license": "BSD-3-Clause",
-                "last_commit": "2026-11-17T16:44:56Z",
-                "open_issues": 33,
-                "owner": "greatscottgadgets",
-                "repo": "luna",
-                "stars": 1150,
-                "topics": [
-                  "fpga",
-                  "hardware",
-                  "usb"
-                ]
-              },
-              "first_seen": "2026-08-28T21:15:22.541Z"
-            },
-            {
-              "node_type": "item",
               "title": "usb-rea",
               "description": "Infers a device's vendor USB protocol from labelled usbmon or USBPcap captures (commands, value encodings, checksums, handshakes, image streams), linking each finding to the packets behind it, and generates a Python driver and Wireshark dissector.",
               "children": [],
@@ -4402,11 +5334,11 @@
                 "id": 1418094021,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T13:19:54Z",
-                "open_issues": 0,
+                "last_commit": "2027-01-01T18:18:06Z",
+                "open_issues": 1,
                 "owner": "emirmrkaljevic",
                 "repo": "usb-rea",
-                "stars": 517,
+                "stars": 1776,
                 "topics": [
                   "cli",
                   "drivers",
@@ -4426,6 +5358,31 @@
             },
             {
               "node_type": "item",
+              "title": "LUNA",
+              "description": "FPGA-based USB analysis and development platform from Great Scott Gadgets, enabling USB sniffing, protocol fuzzing, and custom USB peripheral development via Amaranth HDL.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Amaranth HDL framework for monitoring, hacking, and developing USB devices",
+                "homepage": "https://greatscottgadgets.com/cynthion/",
+                "id": 215722076,
+                "language": "Python",
+                "license": "BSD-3-Clause",
+                "last_commit": "2026-12-02T13:20:29Z",
+                "open_issues": 31,
+                "owner": "greatscottgadgets",
+                "repo": "luna",
+                "stars": 1152,
+                "topics": [
+                  "fpga",
+                  "hardware",
+                  "usb"
+                ]
+              },
+              "first_seen": "2026-08-28T21:15:22.541Z"
+            },
+            {
+              "node_type": "item",
               "title": "OpenVizsla",
               "description": "Open hardware USB protocol tracer with an FPGA capture path and host software for sniffing full and high-speed traffic; boards are sold by sysmocom and 3mdeb.",
               "children": [],
@@ -4440,7 +5397,7 @@
                 "open_issues": 19,
                 "owner": "openvizsla",
                 "repo": "ov_ftdi",
-                "stars": 374,
+                "stars": 373,
                 "topics": []
               },
               "first_seen": "2026-09-13T14:42:06.805Z"
@@ -4461,7 +5418,7 @@
                 "open_issues": 19,
                 "owner": "greatscottgadgets",
                 "repo": "packetry",
-                "stars": 301,
+                "stars": 304,
                 "topics": [
                   "packet-analyzer",
                   "rust",
@@ -4489,11 +5446,11 @@
                 "id": 17494082,
                 "language": "Python",
                 "license": "GPL-2.0",
-                "last_commit": "2026-12-02T01:03:41Z",
-                "open_issues": 41,
+                "last_commit": "2026-12-31T19:05:10Z",
+                "open_issues": 51,
                 "owner": "chipsec",
                 "repo": "chipsec",
-                "stars": 3335,
+                "stars": 3354,
                 "topics": [
                   "firmware",
                   "firmware-security",
@@ -4517,10 +5474,10 @@
                 "language": "C",
                 "license": "GPL-2.0",
                 "last_commit": "2026-05-20T10:06:05Z",
-                "open_issues": 19,
+                "open_issues": 20,
                 "owner": "McMCCRU",
                 "repo": "SNANDer",
-                "stars": 401,
+                "stars": 403,
                 "topics": [
                   "chip-programmer",
                   "prom-writer"
@@ -4544,7 +5501,7 @@
                 "open_issues": 29,
                 "owner": "bbogush",
                 "repo": "nand_programmer",
-                "stars": 392,
+                "stars": 396,
                 "topics": [
                   "flashmemory",
                   "kicad",
@@ -4577,11 +5534,11 @@
                 "id": 23514290,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T18:32:18Z",
-                "open_issues": 35,
+                "last_commit": "2026-12-16T02:34:32Z",
+                "open_issues": 34,
                 "owner": "newaetech",
                 "repo": "chipwhisperer",
-                "stars": 1638,
+                "stars": 1659,
                 "topics": [
                   "chipwhisperer",
                   "security",
@@ -4602,7 +5559,7 @@
                 "id": 155581951,
                 "language": "Python",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-11-27T09:43:30Z",
+                "last_commit": "2026-12-22T09:36:02Z",
                 "open_issues": 0,
                 "owner": "Ledger-Donjon",
                 "repo": "lascar",
@@ -4627,11 +5584,11 @@
                 "id": 207403638,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T09:28:15Z",
+                "last_commit": "2026-12-23T09:50:22Z",
                 "open_issues": 50,
                 "owner": "google",
                 "repo": "scaaml",
-                "stars": 210,
+                "stars": 209,
                 "topics": [
                   "deep-learning",
                   "security",
@@ -4709,7 +5666,7 @@
                 "open_issues": 10,
                 "owner": "SideChannelMarvels",
                 "repo": "Daredevil",
-                "stars": 170,
+                "stars": 171,
                 "topics": []
               },
               "first_seen": "2026-08-31T17:42:38.903Z"
@@ -4741,6 +5698,27 @@
                 ]
               },
               "first_seen": "2026-09-18T14:39:03.881Z"
+            },
+            {
+              "node_type": "item",
+              "title": "SCALib",
+              "description": "Python library for side-channel security evaluation with state-of-the-art leakage assessment and key-recovery algorithms, built for performance on large trace sets.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Side-Channel Analysis Library",
+                "homepage": null,
+                "id": 358496791,
+                "language": "C++",
+                "license": "AGPL-3.0",
+                "last_commit": "2026-11-29T14:18:37Z",
+                "open_issues": 17,
+                "owner": "simple-crypto",
+                "repo": "SCALib",
+                "stars": 124,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             },
             {
               "node_type": "item",
@@ -4781,8 +5759,8 @@
                 "id": 175666641,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-09T16:33:27Z",
-                "open_issues": 16,
+                "last_commit": "2026-12-22T05:41:14Z",
+                "open_issues": 21,
                 "owner": "J08nY",
                 "repo": "pyecsca",
                 "stars": 65,
@@ -4795,6 +5773,39 @@
                 ]
               },
               "first_seen": "2026-08-31T17:42:38.903Z"
+            },
+            {
+              "node_type": "item",
+              "title": "PROLEAD",
+              "description": "Probing-based leakage detection for hardware and software implementations, evaluating side-channel resistance in the probing model; includes FIESTA for statistical fault-injection evaluation. TCHES 2022/2023.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "PROLEAD - A Probing-Based Leakage Detection Tool for Hardware and Software　　　　　　　　　　　　　FIESTA - Fault Injection Evaluation with Statistical Analysis",
+                "homepage": null,
+                "id": 513870367,
+                "language": "C++",
+                "license": "BSD-3-Clause",
+                "last_commit": "2026-12-14T14:38:13Z",
+                "open_issues": 4,
+                "owner": "ChairImpSec",
+                "repo": "PROLEAD",
+                "stars": 50,
+                "topics": [
+                  "armv6m",
+                  "armv7m",
+                  "fault-injection-analysis",
+                  "fault-injection-attacks",
+                  "hardware-simulation",
+                  "masking",
+                  "probing-security",
+                  "random-fault-security",
+                  "side-channel-analysis",
+                  "side-channel-attacks",
+                  "software-simulation"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             },
             {
               "node_type": "item",
@@ -4816,6 +5827,122 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
+            },
+            {
+              "node_type": "item",
+              "title": "M-Step",
+              "description": "Software-based single-stepping framework enabling instruction-level side-channel analysis of Secure world code on Arm TrustZone-M microcontrollers from the Non-Secure world. USENIX Security 2026 artifact.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A Single-Stepping Framework for Side-Channel Analysis on Arm TrustZone-M",
+                "homepage": "https://mstep.eu/",
+                "id": 1144823601,
+                "language": "C",
+                "license": "GPL-3.0",
+                "last_commit": "2026-12-29T11:27:40Z",
+                "open_issues": 0,
+                "owner": "M-Step-Framework",
+                "repo": "m-step",
+                "stars": 26,
+                "topics": [
+                  "cortex-m",
+                  "mcus",
+                  "microarchitectural-attacks",
+                  "microcontrollers",
+                  "security",
+                  "side-channel",
+                  "trustzone"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
+              "title": "rfsnitch",
+              "description": "Hands-on side-channel course teaching SPA and CPA power analysis from scratch using RF transformers as the pickup, recovering a password and an AES key from a microcontroller with no electronics background assumed.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Side-channel analysis (SCA) from scratch: SPA and CPA power attacks with RF transformers that snitch on chips. No electronics background needed.",
+                "homepage": "https://rootkit.es",
+                "id": 1463175696,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-12-27T04:45:42Z",
+                "open_issues": 0,
+                "owner": "therealdreg",
+                "repo": "rfsnitch",
+                "stars": 21,
+                "topics": [
+                  "40c3",
+                  "aes",
+                  "atmega328p",
+                  "avr",
+                  "chipwhisperer",
+                  "correlation-power-analysis",
+                  "course",
+                  "cryptography",
+                  "electronics",
+                  "embedded-security",
+                  "hardware-hacking",
+                  "hardware-security",
+                  "oscilloscope",
+                  "power-analysis",
+                  "python",
+                  "rf-transformer",
+                  "side-channel",
+                  "side-channel-analysis",
+                  "side-channel-attacks",
+                  "siglent"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
+              "title": "esp32-s3-hdmi-tempest",
+              "description": "Reconstructs an HDMI monitor's picture from its cable's radio leakage using only an ESP32-S3 dev board, putting the Wi-Fi radio into an undocumented raw I/Q capture mode near 1.9-2.7 GHz and folding samples on-chip; a TEMPEST/Van Eck side channel on commodity hardware.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Reconstruct an HDMI monitor's screen from its cable's radio leakage using only an ESP32-S3 - a TEMPEST / Van Eck side channel. For authorized security research and education.",
+                "homepage": null,
+                "id": 1507880545,
+                "language": "Python",
+                "license": "GPL-3.0",
+                "last_commit": "2026-12-22T23:51:08Z",
+                "open_issues": 0,
+                "owner": "casaroli",
+                "repo": "esp32-s3-hdmi-tempest",
+                "stars": 8,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Chipwhisperer-Enhanced-Plugins",
+              "description": "University of Tokyo plugin set extending ChipWhisperer with SAKURA-X, ESP32 and CW305/CW310 targets, VISA and PicoScope capture devices, and many-core/GPU-accelerated correlation power analysis. IEEE TCAD 2026.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "ChipWhisperer Plugin Set for Streamlined Side-Channel Attack Evaluation",
+                "homepage": null,
+                "id": 706602293,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-12-12T11:32:07Z",
+                "open_issues": 1,
+                "owner": "hal-lab-u-tokyo",
+                "repo": "chipwhisperer-enhanced-plugins",
+                "stars": 5,
+                "topics": [
+                  "side-channel",
+                  "side-channel-attacks"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             }
           ],
           "description": null,
@@ -4840,7 +5967,7 @@
                 "open_issues": 23,
                 "owner": "newaetech",
                 "repo": "chipshouter-picoemp",
-                "stars": 786,
+                "stars": 799,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -4861,7 +5988,7 @@
                 "open_issues": 1,
                 "owner": "kate-land",
                 "repo": "ga100vfi",
-                "stars": 340,
+                "stars": 359,
                 "topics": []
               },
               "first_seen": "2026-11-16T20:40:55.356Z"
@@ -4878,11 +6005,11 @@
                 "id": 800848307,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-12T13:18:29Z",
+                "last_commit": "2026-12-29T20:39:50Z",
                 "open_issues": 8,
                 "owner": "MKesenheimer",
                 "repo": "fault-injection-library",
-                "stars": 225,
+                "stars": 232,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
@@ -4903,7 +6030,7 @@
                 "open_issues": 0,
                 "owner": "ElectronicCats",
                 "repo": "faultycat",
-                "stars": 203,
+                "stars": 213,
                 "topics": [
                   "electromagnetic-fault-injection",
                   "emfi",
@@ -4985,7 +6112,7 @@
                 "open_issues": 57,
                 "owner": "gusmanb",
                 "repo": "logicanalyzer",
-                "stars": 5100,
+                "stars": 5145,
                 "topics": []
               },
               "first_seen": "2026-09-27T15:18:58.731Z"
@@ -5003,13 +6130,42 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2024-11-05T02:43:18Z",
-                "open_issues": 479,
+                "open_issues": 482,
                 "owner": "DreamSourceLab",
                 "repo": "DSView",
-                "stars": 1457,
+                "stars": 1471,
                 "topics": []
               },
               "first_seen": "2026-09-27T15:18:58.731Z"
+            },
+            {
+              "node_type": "item",
+              "title": "OpenWave",
+              "description": "Windows GUI over UrJTAG that displays live boundary-scan pin states from JTAG-connected chips as a logic-analyzer timing diagram, aimed at motherboard power/reset sequencing at roughly 20 Hz rather than bus decoding.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Live system JTAG-based motherboard Logic analyzer",
+                "homepage": null,
+                "id": 1494437725,
+                "language": "PowerShell",
+                "license": "MIT",
+                "last_commit": "2026-12-23T17:50:45Z",
+                "open_issues": 0,
+                "owner": "buenoshun",
+                "repo": "OpenWave",
+                "stars": 8,
+                "topics": [
+                  "boundary-scan",
+                  "fpga",
+                  "hardware-debugging",
+                  "hardware-test",
+                  "jtag",
+                  "logic-analyzer",
+                  "urjtag"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             }
           ],
           "description": null,
@@ -5030,11 +6186,11 @@
                 "id": 8161461,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-10-11T17:56:51Z",
-                "open_issues": 37,
+                "last_commit": "2026-12-29T13:06:17Z",
+                "open_issues": 34,
                 "owner": "ikarus23",
                 "repo": "MifareClassicTool",
-                "stars": 6586,
+                "stars": 6701,
                 "topics": [
                   "android",
                   "android-nfc",
@@ -5050,6 +6206,34 @@
             },
             {
               "node_type": "item",
+              "title": "OpenSC",
+              "description": "Open-source smart card tools and PKCS#11 middleware for using cryptographic tokens and secure elements from host applications.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Open source smart card tools and middleware. PKCS#11/MiniDriver",
+                "homepage": "https://github.com/OpenSC/OpenSC/wiki",
+                "id": 1999692,
+                "language": "C",
+                "license": "LGPL-2.1",
+                "last_commit": "2027-01-01T15:29:58Z",
+                "open_issues": 119,
+                "owner": "OpenSC",
+                "repo": "OpenSC",
+                "stars": 3157,
+                "topics": [
+                  "c",
+                  "minidriver",
+                  "opensc",
+                  "pkcs11",
+                  "security",
+                  "smartcard"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
               "title": "libnfc",
               "description": "Platform-independent NFC library covering ISO14443-A/B, FeliCa, and MIFARE, and the foundation most other NFC tooling builds on.",
               "children": [],
@@ -5061,10 +6245,10 @@
                 "language": "C",
                 "license": "LGPL-3.0",
                 "last_commit": "2025-03-05T13:47:26Z",
-                "open_issues": 123,
+                "open_issues": 124,
                 "owner": "nfc-tools",
                 "repo": "libnfc",
-                "stars": 2007,
+                "stars": 2013,
                 "topics": [
                   "c",
                   "libnfc",
@@ -5090,7 +6274,7 @@
                 "open_issues": 49,
                 "owner": "nfc-tools",
                 "repo": "mfoc",
-                "stars": 1436,
+                "stars": 1443,
                 "topics": []
               },
               "first_seen": "2026-08-31T17:42:38.903Z"
@@ -5111,10 +6295,73 @@
                 "open_issues": 40,
                 "owner": "nfc-tools",
                 "repo": "mfcuk",
-                "stars": 1132,
+                "stars": 1140,
                 "topics": []
               },
               "first_seen": "2026-08-31T17:42:38.903Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Virtual Smart Card Architecture",
+              "description": "Umbrella project for emulating smart cards and readers, including a PC/SC relay, USB CCID emulator, remote reader, and Android smart-card emulator for APDU-level research.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "umbrella project for emulation of smart card readers or smart cards",
+                "homepage": "http://frankmorgner.github.io/vsmartcard/",
+                "id": 5318301,
+                "language": "C",
+                "license": null,
+                "last_commit": "2026-12-01T00:26:42Z",
+                "open_issues": 2,
+                "owner": "frankmorgner",
+                "repo": "vsmartcard",
+                "stars": 901,
+                "topics": [
+                  "android",
+                  "c",
+                  "ccid",
+                  "emulation",
+                  "nfc",
+                  "pcsc",
+                  "python",
+                  "security",
+                  "smartcard",
+                  "smartcard-reader",
+                  "tizen-wearable"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
+              "title": "liblogicalaccess",
+              "description": "C++ library for RFID and NFC readers across PC/SC, ISO-compliant, and proprietary hardware on Windows, Linux, macOS, and Android.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "C++ RFID / NFC Library for Windows/Linux/Mac/Android. For PC/SC, NFC, ISO compliant and proprietary hardware",
+                "homepage": "https://liblogicalaccess.com",
+                "id": 9775466,
+                "language": "C++",
+                "license": "LGPL-3.0",
+                "last_commit": "2026-12-26T15:17:59Z",
+                "open_issues": 6,
+                "owner": "liblogicalaccess",
+                "repo": "liblogicalaccess",
+                "stars": 282,
+                "topics": [
+                  "av2",
+                  "av3",
+                  "desfire",
+                  "felica",
+                  "library",
+                  "mifare",
+                  "rfid",
+                  "sam"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             },
             {
               "node_type": "item",
@@ -5132,10 +6379,69 @@
                 "open_issues": 18,
                 "owner": "nfc-tools",
                 "repo": "mfoc-hardnested",
-                "stars": 259,
+                "stars": 261,
                 "topics": []
               },
               "first_seen": "2026-09-27T15:18:58.731Z"
+            },
+            {
+              "node_type": "item",
+              "title": "BomberCat",
+              "description": "Open-hardware RP2040 board with an NXP PN7150 NFC controller and an ESP32 co-processor that reads, emulates, and relays NFC cards (including NFCGate relays over Wi-Fi) and replays magnetic-stripe tracks, for authorized audits of contactless readers and payment terminals.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "BomberCat is the latest security tool that combines the most common card technologies: NFC technology (Near Field Communication) and magnetic stripe technology used in access control, identification, and banking cards. Specially created to audit banking terminals, and identify NFC readers and sniffing tools, with this tool you can audit",
+                "homepage": "https://electroniccats.com/store/bombercat/",
+                "id": 504587772,
+                "language": "HTML",
+                "license": "GPL-3.0",
+                "last_commit": "2026-10-12T21:15:12Z",
+                "open_issues": 0,
+                "owner": "ElectronicCats",
+                "repo": "BomberCat",
+                "stars": 188,
+                "topics": [
+                  "arduino",
+                  "ble",
+                  "bluetooth",
+                  "magspoof",
+                  "nfc",
+                  "nfc-card-reader",
+                  "rp2040",
+                  "security",
+                  "security-tools",
+                  "wifi",
+                  "wifinina"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
+              "title": "JCAlgTest",
+              "description": "Automated testing of Java Card API algorithm support and performance on real smart cards from CRoCS, with published results for more than 100 cards.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Automated testing tool for algorithms from JavaCard API supported by particular smart card. Performance testing of almost all available methods. The results for more than 100+ cards.",
+                "homepage": "http://jcalgtest.org",
+                "id": 9152831,
+                "language": "Java",
+                "license": "MIT",
+                "last_commit": "2026-12-01T11:15:00Z",
+                "open_issues": 59,
+                "owner": "crocs-muni",
+                "repo": "JCAlgTest",
+                "stars": 149,
+                "topics": [
+                  "cryptography",
+                  "javacard",
+                  "security",
+                  "smartcard"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             },
             {
               "node_type": "item",
@@ -5153,7 +6459,7 @@
                 "open_issues": 0,
                 "owner": "Menrix",
                 "repo": "NFC_Apdu_Spy",
-                "stars": 12,
+                "stars": 15,
                 "topics": [
                   "apdu",
                   "card-emulation",
@@ -5196,11 +6502,11 @@
                 "id": 7705639,
                 "language": "C",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-30T19:16:37Z",
-                "open_issues": 117,
+                "last_commit": "2026-12-31T11:13:03Z",
+                "open_issues": 46,
                 "owner": "merbanan",
                 "repo": "rtl_433",
-                "stars": 7994,
+                "stars": 8067,
                 "topics": [
                   "433mhz",
                   "rf",
@@ -5224,11 +6530,11 @@
                 "id": 144465372,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T08:12:30Z",
-                "open_issues": 44,
+                "last_commit": "2027-01-01T08:28:13Z",
+                "open_issues": 23,
                 "owner": "RfidResearchGroup",
                 "repo": "proxmark3",
-                "stars": 6293,
+                "stars": 6384,
                 "topics": [
                   "125khz",
                   "clone",
@@ -5256,6 +6562,48 @@
             },
             {
               "node_type": "item",
+              "title": "ESP32-DIV",
+              "description": "Open-source ESP32-S3 handheld wireless toolkit covering Wi-Fi, BLE, 2.4 GHz, Sub-GHz, IR, and RFID/NFC analysis and testing from a touchscreen UI.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "ESP32DIV is a multi-purpose wireless offensive and defensive toolkit powered by an ESP32",
+                "homepage": "https://cifertech.github.io/ESP32-DIV/",
+                "id": 698976765,
+                "language": "C++",
+                "license": "MIT",
+                "last_commit": "2026-11-30T10:39:21Z",
+                "open_issues": 165,
+                "owner": "cifertech",
+                "repo": "ESP32-DIV",
+                "stars": 4685,
+                "topics": [
+                  "arduino",
+                  "attack",
+                  "bluetooth",
+                  "deauthentication-attack",
+                  "deauther",
+                  "defense",
+                  "esp32",
+                  "esp32-s3",
+                  "espressif",
+                  "flipper-zero",
+                  "flipperzero",
+                  "hack",
+                  "infrared-control",
+                  "offensive",
+                  "scanner",
+                  "security-tool",
+                  "sniffer",
+                  "spammer",
+                  "subghz",
+                  "wifi"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
               "title": "ChameleonUltra",
               "description": "Pocket friendly powerful LF and HF emulation & manipulation tool which is based on the open-source project ChameleonMini.",
               "children": [],
@@ -5266,11 +6614,11 @@
                 "id": 581338100,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-11T06:47:53Z",
-                "open_issues": 168,
+                "last_commit": "2026-12-29T20:58:38Z",
+                "open_issues": 140,
                 "owner": "RfidResearchGroup",
                 "repo": "ChameleonUltra",
-                "stars": 3299,
+                "stars": 3372,
                 "topics": [
                   "125khz",
                   "chameleon",
@@ -5289,6 +6637,48 @@
             },
             {
               "node_type": "item",
+              "title": "Evil-M5Project",
+              "description": "Offensive and defensive security firmware for M5Stack and ESP32 boards (Cardputer, Core2/S3, Tab5, StickC, CYD, T-Deck) covering Wi-Fi, BLE, NFC/RFID, Sub-GHz, and network attacks in one modular toolkit.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Open-source offensive and defensive security firmware for M5Stack and ESP32 boards (Cardputer, Core2/S3, Tab5, StickC, CYD, T-Deck and more). One modular firmware for WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. For CTFs, labs and authorized testing.",
+                "homepage": "https://7h30th3r0n3.fr/",
+                "id": 734739273,
+                "language": "C++",
+                "license": "MIT",
+                "last_commit": "2027-01-01T15:26:52Z",
+                "open_issues": 8,
+                "owner": "7h30th3r0n3",
+                "repo": "Evil-M5Project",
+                "stars": 3180,
+                "topics": [
+                  "arduino",
+                  "ble",
+                  "bluetooth",
+                  "cardputer",
+                  "cybersecurity",
+                  "esp32",
+                  "hacking",
+                  "infosec",
+                  "lora",
+                  "m5cardputer",
+                  "m5stack",
+                  "nfc",
+                  "offensive-security",
+                  "pentesting",
+                  "red-team",
+                  "rfid",
+                  "security-tools",
+                  "sub-ghz",
+                  "wardriving",
+                  "wifi"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
               "title": "Awesome Flipper Zero",
               "description": "A collection of Awesome resources for the Flipper Zero device.",
               "children": [],
@@ -5299,11 +6689,11 @@
                 "id": 509598134,
                 "language": "C",
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-28T13:04:15Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-15T13:01:25Z",
+                "open_issues": 1,
                 "owner": "RogueMaster",
                 "repo": "awesome-flipperzero-withModules",
-                "stars": 2064,
+                "stars": 2090,
                 "topics": [
                   "flipper",
                   "flipper-zero",
@@ -5314,6 +6704,39 @@
                 ]
               },
               "first_seen": "2026-08-28T21:15:22.541Z"
+            },
+            {
+              "node_type": "item",
+              "title": "CatSniffer",
+              "description": "Open-hardware USB stick pairing a TI CC1352P7 and a Semtech SX1262 behind an RP2040 for sniffing, communicating with, and attacking Zigbee, Thread, BLE, LoRa, and Sub-1 GHz IoT devices, with Wireshark extcap integration and official support in NCC Group's Sniffle.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "CatSniffer is an original multiprotocol and multiband board for sniffing, communicating, and attacking IoT (Internet of Things) devices using the latest radio IoT protocols. It is a highly portable USB stick that integrates TI CC1352, Semtech SX1262, and an RP2040 for V3 or a Microchip SAMD21E17 for V2",
+                "homepage": "https://electroniccats.com/store/catsniffer-v3/",
+                "id": 287662588,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-12-23T15:21:41Z",
+                "open_issues": 3,
+                "owner": "ElectronicCats",
+                "repo": "CatSniffer",
+                "stars": 981,
+                "topics": [
+                  "ble",
+                  "hardware",
+                  "lora",
+                  "matter",
+                  "rp2040",
+                  "samd21",
+                  "security",
+                  "security-tools",
+                  "sidewalk",
+                  "sniffers",
+                  "zigbee"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             },
             {
               "node_type": "item",
@@ -5328,10 +6751,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-21T00:42:25Z",
-                "open_issues": 39,
+                "open_issues": 38,
                 "owner": "atlas0fd00m",
                 "repo": "rfcat",
-                "stars": 635,
+                "stars": 637,
                 "topics": []
               },
               "first_seen": "2026-08-31T17:42:38.903Z"
@@ -5352,7 +6775,7 @@
                 "open_issues": 0,
                 "owner": "psyb0t",
                 "repo": "piraterf",
-                "stars": 293,
+                "stars": 297,
                 "topics": [
                   "access-point",
                   "carrier",
@@ -5390,11 +6813,11 @@
                 "id": 1213121380,
                 "language": "Go",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-04T05:18:25Z",
+                "last_commit": "2026-12-19T03:17:57Z",
                 "open_issues": 0,
                 "owner": "xunholy",
                 "repo": "promptzero",
-                "stars": 268,
+                "stars": 279,
                 "topics": [
                   "badusb",
                   "cybersecurity",
@@ -5426,11 +6849,11 @@
                 "id": 571815948,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T21:09:56Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-10T22:15:01Z",
+                "open_issues": 0,
                 "owner": "ElectronicCats",
                 "repo": "Minino",
-                "stars": 186,
+                "stars": 187,
                 "topics": [
                   "ble",
                   "esp32",
@@ -5458,11 +6881,11 @@
                 "id": 1265491204,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-08T10:21:32Z",
+                "last_commit": "2026-12-31T04:52:05Z",
                 "open_issues": 0,
                 "owner": "LxveAce",
                 "repo": "cyber-controller",
-                "stars": 105,
+                "stars": 117,
                 "topics": [
                   "cyberdeck",
                   "cybersecurity",
@@ -5507,11 +6930,11 @@
                 "id": 251043704,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T00:27:45Z",
-                "open_issues": 157,
+                "last_commit": "2027-01-01T15:52:46Z",
+                "open_issues": 139,
                 "owner": "portapack-mayhem",
                 "repo": "mayhem-firmware",
-                "stars": 5570,
+                "stars": 5649,
                 "topics": [
                   "hackrf",
                   "hackrf-components",
@@ -5541,7 +6964,7 @@
                 "open_issues": 75,
                 "owner": "BatchDrake",
                 "repo": "SigDigger",
-                "stars": 2955,
+                "stars": 2978,
                 "topics": [
                   "ask",
                   "digital-signal-analyzer",
@@ -5569,16 +6992,49 @@
                 "language": "C++",
                 "license": "GPL-3.0",
                 "last_commit": "2025-12-06T15:44:29Z",
-                "open_issues": 61,
+                "open_issues": 62,
                 "owner": "miek",
                 "repo": "inspectrum",
-                "stars": 2554,
+                "stars": 2576,
                 "topics": [
                   "dsp",
                   "sdr"
                 ]
               },
               "first_seen": "2026-08-31T17:42:38.903Z"
+            },
+            {
+              "node_type": "item",
+              "title": "KAT",
+              "description": "Terminal keyfob analysis toolkit in Rust that captures, decodes, and retransmits car key fob, garage, and gate remote signals across 170 protocols via HackRF, RTL-SDR, Flipper Zero, or SoapySDR radios, with KeeLoq, PSA, and HiTag2 key recovery.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Keyfob Analysis Toolkit",
+                "homepage": "https://kat.karazajac.io/",
+                "id": 1158190721,
+                "language": "Rust",
+                "license": "BSD-3-Clause",
+                "last_commit": "2027-01-01T03:00:53Z",
+                "open_issues": 0,
+                "owner": "KaraZajac",
+                "repo": "KAT",
+                "stars": 153,
+                "topics": [
+                  "automotive-security",
+                  "flipper-zero",
+                  "hackrf",
+                  "keeloq",
+                  "keyfob",
+                  "rolling-code",
+                  "rtl-sdr",
+                  "rust",
+                  "sdr",
+                  "subghz",
+                  "tui"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             }
           ],
           "description": null,
@@ -5599,11 +7055,11 @@
                 "id": 208325027,
                 "language": "C++",
                 "license": null,
-                "last_commit": "2026-12-02T03:16:01Z",
-                "open_issues": 203,
+                "last_commit": "2026-12-31T03:13:01Z",
+                "open_issues": 201,
                 "owner": "justcallmekoko",
                 "repo": "ESP32Marauder",
-                "stars": 13306,
+                "stars": 13667,
                 "topics": [
                   "arduino",
                   "beacon",
@@ -5642,10 +7098,10 @@
                 "language": "C",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-16T07:45:17Z",
-                "open_issues": 98,
+                "open_issues": 99,
                 "owner": "open-sdr",
                 "repo": "openwifi",
-                "stars": 4892,
+                "stars": 4965,
                 "topics": [
                   "802-11",
                   "ad9361",
@@ -5683,11 +7139,11 @@
                 "id": 891566125,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-16T06:10:20Z",
-                "open_issues": 90,
+                "last_commit": "2026-12-23T11:10:04Z",
+                "open_issues": 100,
                 "owner": "GhostESP-Revival",
                 "repo": "GhostESP",
-                "stars": 1204,
+                "stars": 1349,
                 "topics": [
                   "ble",
                   "bluetooth-low-energy",
@@ -5713,6 +7169,80 @@
             },
             {
               "node_type": "item",
+              "title": "ESP32WifiPhisher",
+              "description": "Headless WiFi, BLE and network pentest suite for ESP32 with a browser-flashable web UI — recon, Evil Twin/Karma, full deauth arsenal, handshake/PMKID capture, BLE spam, host discovery and port scanning.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Headless WiFi, BLE & network pentest suite for ESP32 — web UI, recon, Evil Twin/Karma, deauth arsenal, handshake capture, BLE spam, host discovery & port scanner.",
+                "homepage": "https://espwifiphisher.alexxdal.com",
+                "id": 889096331,
+                "language": "C",
+                "license": "MIT",
+                "last_commit": "2026-12-31T18:42:35Z",
+                "open_issues": 7,
+                "owner": "Alexxdal",
+                "repo": "ESP32WifiPhisher",
+                "stars": 403,
+                "topics": [
+                  "badusb",
+                  "beacon",
+                  "captive-portal",
+                  "deauth",
+                  "esp-idf",
+                  "esp32",
+                  "evil-twin",
+                  "hacking",
+                  "handshake",
+                  "iot",
+                  "offensive",
+                  "penetration-testing",
+                  "spammer",
+                  "wifi",
+                  "wifi-hacking",
+                  "wifiphisher",
+                  "wpa2"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
+              "title": "mezz",
+              "description": "Self-contained Wi-Fi sandbox that turns a Linux host into an isolated access point with DNS logging for inspecting your own IoT devices' traffic.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A self-contained wifi sandbox for inspecting your own IoT devices",
+                "homepage": "https://www.abgeo.dev/projects/mezz/",
+                "id": 1233120574,
+                "language": "Shell",
+                "license": "GPL-3.0",
+                "last_commit": "2026-05-10T20:34:49Z",
+                "open_issues": 0,
+                "owner": "ABGEO",
+                "repo": "mezz",
+                "stars": 84,
+                "topics": [
+                  "access-point",
+                  "dnsmasq",
+                  "docker",
+                  "docker-compose",
+                  "hostapd",
+                  "iot",
+                  "iot-security",
+                  "mitmproxy",
+                  "network-analysis",
+                  "networking",
+                  "penetration-testing",
+                  "security-tools",
+                  "wifi"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
               "title": "wifisting",
               "description": "GTK4 wireless security toolkit for Linux bundling 58 modules across Wi-Fi, Bluetooth, RF, and router/network MITM workflows in one interface.",
               "children": [],
@@ -5727,7 +7257,7 @@
                 "open_issues": 0,
                 "owner": "yslxotwod",
                 "repo": "wifisting",
-                "stars": 35,
+                "stars": 38,
                 "topics": [
                   "bluetooth",
                   "bluetooth-hacking",
@@ -5777,7 +7307,7 @@
             "open_issues": 1,
             "owner": "swisskyrepo",
             "repo": "HardwareAllTheThings",
-            "stars": 1021,
+            "stars": 1047,
             "topics": [
               "gadgets",
               "hacktoberfest",
@@ -5807,7 +7337,7 @@
             "open_issues": 6,
             "owner": "praetorian-inc",
             "repo": "DVRF",
-            "stars": 720,
+            "stars": 722,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:22.541Z"
@@ -5824,11 +7354,11 @@
             "id": 701484093,
             "language": "C",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T11:58:58Z",
+            "last_commit": "2026-12-31T13:34:29Z",
             "open_issues": 0,
             "owner": "mytechnotalent",
             "repo": "Embedded-Hacking",
-            "stars": 235,
+            "stars": 238,
             "topics": [
               "c",
               "cyber",
@@ -5877,6 +7407,61 @@
         },
         {
           "node_type": "item",
+          "title": "Hardware Hacking Starter Pack",
+          "description": "Structured curriculum for learning hardware security from foundations through communication protocols, firmware, attack vectors and reverse engineering, with a live site and beginner-to-advanced learning paths.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "🛠️ Ultimate Hardware Hacking Guide | IoT security, embedded systems, UART/SPI analysis, and hardware reverse engineering",
+            "homepage": "http://hw101.me/Hardware-Hacking-Starter-Pack/",
+            "id": 986427116,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-12-20T01:17:51Z",
+            "open_issues": 1,
+            "owner": "seedon198",
+            "repo": "Hardware-Hacking-Starter-Pack",
+            "stars": 76,
+            "topics": [
+              "embedded-systems",
+              "hardware-hacking",
+              "iot-security",
+              "pcb-analysis",
+              "reverse-engineering",
+              "security-guide",
+              "spi",
+              "uart"
+            ]
+          },
+          "first_seen": "2027-01-01T18:32:12.089Z"
+        },
+        {
+          "node_type": "item",
+          "title": "0xFFFFE",
+          "description": "Practical guide and starter toolkit on fuzzing fundamentals for firmware engineers, covering bare-metal, FreeRTOS/Zephyr and embedded Linux code.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Fuzzing Fundamentals For Firmware Engineers",
+            "homepage": null,
+            "id": 1000430395,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-21T18:07:42Z",
+            "open_issues": 0,
+            "owner": "david-cermak",
+            "repo": "0xFFFFE",
+            "stars": 6,
+            "topics": [
+              "firmware",
+              "fuzzing",
+              "getting-started"
+            ]
+          },
+          "first_seen": "2027-01-01T18:32:12.089Z"
+        },
+        {
+          "node_type": "item",
           "title": "root-node",
           "description": "Intentionally vulnerable ESP8266-based IoT training device for learning embedded security hands-on: web exploitation, serial attacks, insecure storage, and firmware analysis.",
           "children": [],
@@ -5914,7 +7499,7 @@
                 "open_issues": 2,
                 "owner": "GainSec",
                 "repo": "anti-crime-ecosystem-research",
-                "stars": 253,
+                "stars": 255,
                 "topics": [
                   "ai",
                   "android",
@@ -5955,7 +7540,7 @@
                 "open_issues": 19,
                 "owner": "OWASP",
                 "repo": "IoT-Security-Verification-Standard-ISVS",
-                "stars": 164,
+                "stars": 165,
                 "topics": []
               },
               "first_seen": "2026-09-27T15:18:58.731Z"
@@ -5973,10 +7558,10 @@
                 "language": "Python",
                 "license": "CC-BY-SA-4.0",
                 "last_commit": "2026-08-02T21:01:49Z",
-                "open_issues": 21,
+                "open_issues": 23,
                 "owner": "OWASP",
                 "repo": "owasp-istg",
-                "stars": 148,
+                "stars": 154,
                 "topics": [
                   "assurance",
                   "checklist",
@@ -5993,6 +7578,47 @@
                 ]
               },
               "first_seen": "2026-08-31T17:42:38.903Z"
+            },
+            {
+              "node_type": "item",
+              "title": "RFSAM",
+              "description": "Radio Frequency Security Assessment Methodology from Electronic Cats and PWNLabs: an open field guide that walks RF assessments from spectrum through signal, link, crypto, attack, and application layers per protocol, with cited verification procedures and worked examples.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Radio Frequency Security Assessment Methodology — a field guide to RF security: pick a technology, get the kit and the cited verification procedures.",
+                "homepage": "rfsam.org",
+                "id": 1269055632,
+                "language": "HTML",
+                "license": "CC-BY-SA-4.0",
+                "last_commit": "2026-12-30T19:22:36Z",
+                "open_issues": 0,
+                "owner": "ElectronicCats",
+                "repo": "RFSAM",
+                "stars": 8,
+                "topics": [
+                  "5g",
+                  "audit",
+                  "ble",
+                  "bsam",
+                  "electronic-cats",
+                  "lora",
+                  "lte",
+                  "methodology",
+                  "osstmm",
+                  "rf",
+                  "rf-security",
+                  "rfid",
+                  "rfsam",
+                  "sdr",
+                  "security-assessment",
+                  "sub-ghz",
+                  "wifi",
+                  "wireless-security",
+                  "zigbee"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             }
           ],
           "description": null,
@@ -6012,12 +7638,12 @@
                 "homepage": null,
                 "id": 1331754852,
                 "language": null,
-                "license": "NOASSERTION",
-                "last_commit": "2026-11-23T09:32:39Z",
-                "open_issues": 1,
+                "license": "CC-BY-4.0",
+                "last_commit": "2026-12-28T11:02:45Z",
+                "open_issues": 0,
                 "owner": "Platanor",
                 "repo": "hardware-compliance-handbook",
-                "stars": 33,
+                "stars": 36,
                 "topics": [
                   "awesome-list",
                   "ce-marking",
@@ -6076,10 +7702,10 @@
                     "language": null,
                     "license": "CC0-1.0",
                     "last_commit": "2026-11-16T21:47:33Z",
-                    "open_issues": 8,
+                    "open_issues": 25,
                     "owner": "iDoka",
                     "repo": "awesome-canbus",
-                    "stars": 3596,
+                    "stars": 3655,
                     "topics": [
                       "automotive",
                       "automotive-security",
@@ -6117,11 +7743,11 @@
                     "id": 317634009,
                     "language": null,
                     "license": "CC0-1.0",
-                    "last_commit": "2026-11-16T18:46:09Z",
-                    "open_issues": 2,
+                    "last_commit": "2026-12-07T23:40:12Z",
+                    "open_issues": 3,
                     "owner": "iDoka",
                     "repo": "awesome-automotive-can-id",
-                    "stars": 1039,
+                    "stars": 1063,
                     "topics": [
                       "automotive",
                       "automotive-security",
@@ -6153,23 +7779,28 @@
                   "children": [],
                   "repo_info": {
                     "archived": false,
-                    "description": "This repository is an awesome list for automotive security",
-                    "homepage": null,
+                    "description": "Curated list of automotive security tools and resources: CAN bus analysis, ECU firmware reverse engineering, diagnostics (UDS/DoIP), RF key fob research, V2X and EV charging security.",
+                    "homepage": "https://hexsecs.github.io/awesome-kb/automotive-security/",
                     "id": 722164021,
                     "language": "Python",
                     "license": "CC0-1.0",
-                    "last_commit": "2026-12-01T09:26:35Z",
-                    "open_issues": 4,
+                    "last_commit": "2027-01-01T09:23:05Z",
+                    "open_issues": 6,
                     "owner": "hexsecs",
                     "repo": "awesome-automotive-security",
-                    "stars": 35,
+                    "stars": 38,
                     "topics": [
                       "automotive-security",
                       "awesome",
                       "awesome-list",
                       "awesome-lists",
+                      "can-bus",
+                      "car-hacking",
+                      "ecu",
+                      "firmware",
                       "list",
-                      "security"
+                      "security",
+                      "vehicle-security"
                     ]
                   },
                   "first_seen": "2026-08-28T21:15:22.541Z"
@@ -6197,7 +7828,7 @@
                     "open_issues": 1,
                     "owner": "neutrinoguy",
                     "repo": "awesome-ics-writeups",
-                    "stars": 215,
+                    "stars": 216,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -6234,11 +7865,11 @@
                 "id": 104612770,
                 "language": null,
                 "license": "Unlicense",
-                "last_commit": "2026-10-10T10:02:00Z",
-                "open_issues": 41,
+                "last_commit": "2026-12-19T02:50:04Z",
+                "open_issues": 78,
                 "owner": "nhivp",
                 "repo": "Awesome-Embedded",
-                "stars": 9384,
+                "stars": 9485,
                 "topics": [
                   "ai",
                   "autosar",
@@ -6275,11 +7906,11 @@
                 "id": 133933655,
                 "language": null,
                 "license": "CC0-1.0",
-                "last_commit": "2026-10-16T17:48:41Z",
-                "open_issues": 11,
+                "last_commit": "2026-12-24T05:59:03Z",
+                "open_issues": 16,
                 "owner": "V33RU",
                 "repo": "awesome-connected-things-sec",
-                "stars": 3585,
+                "stars": 3605,
                 "topics": [
                   "automotive-security",
                   "awesome",
@@ -6313,10 +7944,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2023-10-17T12:23:20Z",
-                "open_issues": 4,
+                "open_issues": 7,
                 "owner": "fkie-cad",
                 "repo": "awesome-embedded-and-iot-security",
-                "stars": 2546,
+                "stars": 2575,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -6344,7 +7975,7 @@
                 "open_issues": 0,
                 "owner": "enovella",
                 "repo": "TEE-reversing",
-                "stars": 1055,
+                "stars": 1063,
                 "topics": [
                   "android",
                   "arm-trustzone",
@@ -6369,7 +8000,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2025-10-03T22:06:03Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "engn33r",
                 "repo": "awesome-bluetooth-security",
                 "stars": 626,
@@ -6390,6 +8021,42 @@
             },
             {
               "node_type": "item",
+              "title": "Awesome Hardware Hacking and IoT Security",
+              "description": "Curated hardware hacking and IoT security study path covering techniques, tools, firmware analysis, wireless and protocol research, books, papers, and trainings.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A curated list of awesome hardware hacking and IoT security resources: techniques, tools, firmware analysis, wireless and protocol research, books, papers, trainings, CTFs, talks and communities.",
+                "homepage": null,
+                "id": 375233545,
+                "language": null,
+                "license": "CC-BY-SA-4.0",
+                "last_commit": "2026-12-25T14:41:56Z",
+                "open_issues": 3,
+                "owner": "JoasASantos",
+                "repo": "Awesome-Hardware-and-IoT-Hacking",
+                "stars": 434,
+                "topics": [
+                  "awesome-list",
+                  "bluetooth",
+                  "car-hacking",
+                  "embedded-security",
+                  "fault-injection",
+                  "firmware-analysis",
+                  "hardware-hacking",
+                  "iot-security",
+                  "penetration-testing",
+                  "reverse-engineering",
+                  "rfid",
+                  "sdr",
+                  "side-channel",
+                  "zigbee"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
+            },
+            {
+              "node_type": "item",
               "title": "Awesome UEFI Security",
               "description": "Curated collection of UEFI security papers, tools, exploits, talks, and CTF challenges.",
               "children": [],
@@ -6401,10 +8068,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2025-09-04T16:38:12Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "river-li",
                 "repo": "awesome-uefi-security",
-                "stars": 240,
+                "stars": 243,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -6417,6 +8084,32 @@
                 ]
               },
               "first_seen": "2026-11-06T17:41:07.787Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Awesome Side-Channel Attacks",
+              "description": "Curated collection of side-channel attack resources spanning tutorials, leakage-assessment papers and datasets, conferences, and analysis tooling.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A curated list of awesome side-channel attack resources",
+                "homepage": null,
+                "id": 293409187,
+                "language": null,
+                "license": "CC0-1.0",
+                "last_commit": "2025-11-23T15:17:55Z",
+                "open_issues": 2,
+                "owner": "phonchi",
+                "repo": "awesome-side-channel-attack",
+                "stars": 124,
+                "topics": [
+                  "power-analysis-attack",
+                  "security",
+                  "side-channel",
+                  "side-channel-attacks"
+                ]
+              },
+              "first_seen": "2027-01-01T18:32:12.089Z"
             }
           ]
         },
@@ -6437,11 +8130,11 @@
                 "id": 75189212,
                 "language": null,
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T22:05:08Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-31T03:44:33Z",
+                "open_issues": 21,
                 "owner": "jivoi",
                 "repo": "awesome-osint",
-                "stars": 31521,
+                "stars": 32274,
                 "topics": [
                   "awesome-list",
                   "osint",
@@ -6463,10 +8156,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2024-06-02T22:40:13Z",
-                "open_issues": 72,
+                "open_issues": 76,
                 "owner": "carpedm20",
                 "repo": "awesome-hacking",
-                "stars": 17627,
+                "stars": 17777,
                 "topics": [
                   "awesome",
                   "hacking"
@@ -6487,10 +8180,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-01-11T02:00:26Z",
-                "open_issues": 441,
+                "open_issues": 526,
                 "owner": "sbilly",
                 "repo": "awesome-security",
-                "stars": 15194,
+                "stars": 15302,
                 "topics": [
                   "awesome-list",
                   "security"
@@ -6511,10 +8204,10 @@
                 "language": null,
                 "license": "NOASSERTION",
                 "last_commit": "2024-06-07T05:09:47Z",
-                "open_issues": 25,
+                "open_issues": 26,
                 "owner": "rshipp",
                 "repo": "awesome-malware-analysis",
-                "stars": 14483,
+                "stars": 14567,
                 "topics": [
                   "analysis-framework",
                   "automated-analysis",
@@ -6552,10 +8245,10 @@
                 "language": "JavaScript",
                 "license": "CC0-1.0",
                 "last_commit": "2024-07-22T19:59:35Z",
-                "open_issues": 75,
+                "open_issues": 77,
                 "owner": "apsdehal",
                 "repo": "awesome-ctf",
-                "stars": 12042,
+                "stars": 12096,
                 "topics": [
                   "awesome",
                   "ctf",
@@ -6577,11 +8270,11 @@
                 "id": 37659549,
                 "language": "Python",
                 "license": "Artistic-2.0",
-                "last_commit": "2026-06-01T14:15:45Z",
-                "open_issues": 41,
+                "last_commit": "2026-12-22T15:36:31Z",
+                "open_issues": 26,
                 "owner": "paralax",
                 "repo": "awesome-honeypots",
-                "stars": 10704,
+                "stars": 10789,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -6604,11 +8297,11 @@
                 "id": 22117770,
                 "language": "Makefile",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T08:22:12Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-28T06:16:39Z",
+                "open_issues": 15,
                 "owner": "ashishb",
                 "repo": "android-security-awesome",
-                "stars": 9873,
+                "stars": 9951,
                 "topics": [
                   "android",
                   "awesome",
@@ -6632,10 +8325,10 @@
                 "language": null,
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T11:28:53Z",
-                "open_issues": 126,
+                "open_issues": 176,
                 "owner": "meirwah",
                 "repo": "awesome-incident-response",
-                "stars": 9626,
+                "stars": 9726,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -6652,20 +8345,20 @@
             {
               "node_type": "item",
               "title": "Application Security",
-              "description": "Secure development practices, code analysis, and application security testing.",
+              "description": "🗄️ - Secure development practices, code analysis, and application security testing.",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "A curated list of resources for learning about application security",
                 "homepage": "https://paragonie.com/projects",
                 "id": 34877308,
                 "language": "PHP",
                 "license": "MIT",
                 "last_commit": "2026-11-25T07:52:42Z",
-                "open_issues": 54,
+                "open_issues": 61,
                 "owner": "paragonie",
                 "repo": "awesome-appsec",
-                "stars": 7161,
+                "stars": 7181,
                 "topics": [
                   "application-security",
                   "curated",
@@ -6689,11 +8382,11 @@
                 "id": 154854935,
                 "language": "Python",
                 "license": "CC0-1.0",
-                "last_commit": "2026-09-14T06:12:02Z",
+                "last_commit": "2026-12-10T05:57:35Z",
                 "open_issues": 2,
                 "owner": "cpuu",
                 "repo": "awesome-fuzzing",
-                "stars": 1029,
+                "stars": 1035,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -6724,10 +8417,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-09-02T02:10:47Z",
-                "open_issues": 102,
+                "open_issues": 101,
                 "owner": "sindresorhus",
                 "repo": "awesome",
-                "stars": 546165,
+                "stars": 562448,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -6751,10 +8444,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-05T23:20:38Z",
-                "open_issues": 16,
+                "open_issues": 39,
                 "owner": "jnv",
                 "repo": "lists",
-                "stars": 11694,
+                "stars": 11753,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -6772,29 +8465,33 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T08:16:03.083Z",
+    "last_updated": "2027-01-01T18:32:12.089Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of embedded security tools and resources: firmware analysis, reverse engineering, hardware hacking, IoT security, fuzzing, secure boot, side-channel analysis, and SDR.",
-      "homepage": null,
+      "homepage": "https://hexsecs.github.io/awesome-kb/embedded-security/",
       "id": 516810275,
       "language": "JavaScript",
       "license": "CC0-1.0",
-      "last_commit": "2026-12-01T20:45:07Z",
+      "last_commit": "2027-01-01T08:58:33Z",
       "open_issues": 4,
       "owner": "hexsecs",
       "repo": "awesome-embedded-security",
-      "stars": 84,
+      "stars": 96,
       "topics": [
         "awesome",
         "awesome-list",
         "embedded",
         "embedded-security",
+        "firmware",
+        "hardware-hacking",
+        "iot-security",
+        "reverse-engineering",
         "security",
         "security-tools"
       ]
     },
-    "original_repository_sha": "2e535b3f2f09b443e00743700fd644428d6c4db2",
+    "original_repository_sha": "717ab8c6a54a649796b92b259b9c51be0360d419",
     "enhanced_repository": "enhansome/enhansome-embedded-security",
     "enhanced_repository_description": null,
     "title": "Awesome Embedded Security with stars"
